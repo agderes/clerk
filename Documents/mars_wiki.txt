@@ -1,0 +1,605 @@
+Mars
+Başlığın diğer anlamları için Mars (anlam ayrımı) sayfasına bakınız.
+Mars
+Her iki kutbunda beyaz buzulları ve yüzeyinde koyu lekeleri olan kızıl-turuncu küre
+Hope yörünge aracı tarafından elde edilen gerçek rengiyle Mars.[a] Merkezde Tharsis Montes, hemen solunda Olympus Mons ve sağında Valles Marineris görülmektedir.
+Belirtmeler
+Sıfatlar	Marslı
+Sembol	♂
+Yörünge özellikleri [1]
+Dönem J2000
+Günöte	249.261.000 km
+(1,66621 AU)[2]
+Günberi	206.650.000 km
+(1,3814 AU)[2]
+Yarı büyük eksen
+227.939.366 km
+(1,52368055 AU)[3]
+Dış merkezlik	0,0934[2]
+Yörünge periyodu
+686,980 gün
+(1,88085 y; 668,5991 sol)[2]
+Kavuşum dönemi
+779,94 gün
+(2,1354 y)[3]
+Ortalama yörünge hızı
+24,07 km/s[2]
+Ortalama ayrıklık
+19,412°[2]
+Yörünge eğikliği	
+Tutuluma 1,850°
+Güneş ekvatoruna 5,65°
+Değişmeyen düzleme 1,63°[4]
+Çıkış düğümü boylamı
+49,57854°[2]
+Günberi zamanı
+11 Şubat 2028[5]
+Günberi açısı
+286,5°[3]
+Uyduları	2 (Phobos ve Deimos)
+Fiziksel özellikler
+Ortalama yarıçap
+3.389,5 ± 0,2 km[b][6][7]
+Ekvatoral yarıçap	3.396,2 ± 0,1 km[b][6]
+(0,533 Dünya)
+Kutupsal yarıçap
+3.376,2 ± 0,1 km[b][6]
+(0,531 Dünya)
+Basıklık	0,00589±0,00015[6]
+Yüzey alanı
+1,4437×108 km2[8]
+(0,284 Dünya)
+Hacim	1,63118×1011 km3[9]
+(0,151 Dünya)
+Kütle	6,4171×1023 kg[10]
+(0,107 Dünya)
+Ortalama yoğunluk
+3,9335 g/cm3[9]
+Yüzey kütle çekimi
+3,72076 metre bölü saniye kare (0,3794 g0)[11]
+Atalet momenti faktörü
+0,3644±0,0005[10]
+Kurtulma hızı
+5,027 km/s
+(18.100 km/h)[12]
+Sinodal dönme süresi
+1,02749125 gün[13]
+24sa 39dk 36s
+Yıldız dönme süresi
+1,025957 gün
+24sa 37dk 22,7s[9]
+Ekvatoral dönme hızı
+241 m/s
+(870 km/h)[2]
+Eksen eğikliği
+25,19° (yörünge düzlemine)[2]
+Kuzey kutbu sağ açıklık
+317,269°[14]
+Kuzey kutbu dik açıklık
+54,432°[14]
+Albedo	
+0,170 geometrik[15]
+0,25 Bond[2]
+Sıcaklık	209 K (-64 °C; -83,2 °F) (siyah cisim sıcaklığı)[16]
+Yüzey sıcaklığı	min.	ort.	maks.
+Kelvin	130 K	210 K[2]	308 K
+Celsius	−110 °C[17]	−60 °C[18]	35 °C[17]
+Yüzey soğurulan doz hızı
+8,8 µGy/sa[19]
+Yüzey Eşdeğer doz hızı
+27 µSv/sa[19]
+Görünür kadir
+−2,94 ile +1,86 arası[20]
+Mutlak kadir (H)
+−1,5[21]
+Açısal çap
+3,5–25,1″[2]
+Atmosfer[2][22]
+Yüzey basıncı
+0,636 (0,4–0,87) kPa
+0,00628 atm
+Bileşimleri	
+%95,97 karbondioksit
+%1,93 argon
+%1,89 azot
+%0,146 oksijen
+%0,0557 karbonmonoksit
+%0,0210 su buharı
+%0,0100 azot oksit
+%0,00025 neon
+%0,00008 ağır su
+%0,00003 kripton
+%0,00001 ksenon
+  Wikimedia Commons'ta ilgili ortam
+
+Daha fazla göster
+Mars,[c] Güneş Sistemi'nin Güneş'ten itibaren dördüncü gezegeni. Roma mitolojisindeki savaş tanrısı Mars'a ithafen adlandırılmıştır. Yüzeyindeki yaygın demir oksitten dolayı kızılımsı bir görünüme sahip olduğu için "Kızıl Gezegen" olarak da bilinmektedir.
+
+İnce bir atmosferi olan Mars gerek Ay'daki gibi meteor kraterlerini, gerekse Dünya'daki gibi volkan, vadi, çöl ve kutup bölgelerini içeren çehresiyle bir karasal gezegendir. Ayrıca dönme periyodu ve mevsim dönemleri Dünya'nınkine çok benzer. 2 adet uydusu bulunmaktadır.
+
+Mars'taki Olimpos Dağı (Olympus Mons, yüksekliği 21 km), Güneş Sistemi'nde bilinen en yüksek dağdır ve Marineris Vadisi (Valles Marineris, uzunluğu 4.000 km) adı verilen kanyon en büyük kanyondur. Ayrıca Haziran 2008'de Nature dergisinde yayımlanan üç makalede açıklandığı gibi, Mars'ın kuzey yarımküresinde 10.600 km uzunluğunda ve 8.500 km genişliğindeki dev bir meteor kraterinin varlığı saptanmıştır. Bu krater, bugüne kadar keşfedilmiş en büyük meteor kraterinin (Ay'ın güney kutbu kısmındaki Atkien Havzası) dört misli büyüklüğündedir.[25][26]
+
+Mars, Dünya hariç tutulursa, hâlen Güneş Sistemi'ndeki gezegenler içinde sıvı su ve yaşam içermesi en muhtemel gezegen olarak görülmektedir.[27] Mars Express ve Mars Reconnaissance Orbiter keşif projelerinin radar verileri gerek kutuplarda (Temmuz 2005)[28] gerekse orta bölgelerde (Kasım 2008)[29] geniş miktarlarda su buzlarının var olduğunu ortaya koymuş bulunmaktadır. 31 Temmuz 2008'de Phoenix Mars Lander adlı robotik uzay gemisi Mars toprağının sığ bölgelerindeki su buzlarından örnekler almayı başarmıştır.[30]
+
+Günümüzde, Mars, yörüngelerine oturmuş üç uzay gemisine evsahipliği yapmaktadır: Mars Odyssey, Mars Express ve Mars Reconnaissance Orbiter. Mars, Dünya hariç tutulursa, Güneş Sistemi'ndeki herhangi bir sıradan gezegenden ibaret değildir. Yüzeyi pek çok uzay aracına ev sahipliği yapmıştır. Bu uzay araçlarıyla elde edilen jeolojik veriler şunu ortaya koymuştur ki, Mars önceden su konusunda geniş bir çeşitliliğe sahipti; hatta geçen on yıllık süre sırasında gayzer (kaynaç) türü su fışkırma veya akıntıları meydana gelmişti.[31] NASA'nın Mars Global Surveyor projesi kapsamında sürdürülen incelemeler Mars'ın güney kutbu buz bölgesinin geri çekilmiş olduğunu ortaya koymuştur.[32] Bilim insanları, 2006'da Mars yörüngesine oturtulan "Mars Reconnaissance Orbiter" (Mars Yörünge Kaşifi) uydusundan alınan veriler sonucu, Mars'ta sıcak aylarda tuzlu su akıntılarının oluştuğunu bildirmişlerdir.[33]
+
+Mars'ın 1877 yılında astronom Asaph Hall tarafından keşfedilen Phobos ve Deimos adları verilmiş, düzensiz biçimli iki küçük uydusu vardır. Mars Dünya'dan çıplak gözle görülebilmektedir. "Görünür kadir"i −2,9'a[34] ulaşır ki bu, çıplak gözle çoğu zaman Jüpiter Mars'tan daha parlak görünmesine karşın; ancak Venüs, Ay ve Güneş'çe aşılabilen bir parlaklıktır.
+
+Etimoloji ve adlandırma
+Mars adı, Roma mitolojisinde yer alan savaş tanrısı Mars kökenlidir[35] ve Mart ayı ile eş kökenli olmaktadır. Bu isim gezegenin kırmızı renginin kan ile bağdaşlaştırılması dolayısıyla verilmiştir.[36]
+
+Dünyadaki pek çok dilde gezegeni tanımlamak için bu köke dayanan isimler kullanılmakla birlikte, bazı dillerde farklı isimlendirmeler mevcut olmaktadır. Yunancada yer alan Ἄρης (Arēs) kelimesi bu dilde gezegeni tanımlamak için kullanılmaktadır ve Mars'ın coğrafyası ile ilgili araştırmalar yürüten bir bilim dalı olan areoloji bu kökten türetilmiştir.[37]
+
+Gezegenin kırmızı rengine atfen Arapçada Mars için ateş ile ilişkili مريخ (merrîh)[38] kelimesi kullanılmaktadır. Bu kullanım Farsça, Urdu, Malayca ve Svahili dillerinde de kullanılmakta olup, Türkçede de eskimiş olan "Merih" şekliyle bulunmaktadır.[24] Kâşgarlı Mahmud'un Türkçe-Arapça sözlüğü Dîvânu Lugâti't-Türk eserinde Mars için Bakır Sokım kelimesi kullanılmıştır.[23] Arapça "düşen, düşük" anlamına gelen ساقط (sāḳiṭ) sözcüğünden alıntı olan Sakıt,[39] eskimiş bir kelime olup Mars anlamına gelmektedir.[24] Çincede yer alan ve ateş yıldızı anlamına gelen 火星 (Pinyin: Huǒxīng) sözcüğü ise kendine Korece, Japonca ve Vietnamcada kullanım edinmiştir.
+
+Fiziksel özellikler
+Mars'ın yarıçapı Dünya'nınkinin yaklaşık yarısı kadardır. Yoğunluğu Dünya'nınkinden daha az olup, hacmi Dünya'nın hacminin %15'i, kütlesi ise Dünya'nınkinin %11'i kadardır. Mars'ın Merkür'den daha büyük ve daha ağır olmasına karşılık, Merkür ondan daha yoğundur. Bu yüzden Merkürün yüzeyindeki yerçekimi Mars'ınkinden daha fazladır. Mars, boyutu, kütlesi ve yüzeyindeki yerçekimi bakımından Dünya ile Ay arasında yer alır. Mars yüzeyinin kızıl-turuncu görünümü hematit ya da pas adıyla tanınan demiroksitten (Fe2O3) kaynaklanır.[40]
+
+Jeoloji ("arkeoloji")
+
+Dört "karasal gezegen"in[41] boyutlarının mukayesesi: Soldan sağa doğru Merkür, Venüs, Dünya ve Mars
+
+Mars’ın üstteki topoğrafik haritasında daha ziyade volkanik platolar (kırmızı) ve çarpışma havzaları (mavi) hakim görünmektedir.
+Uydu gözlemleri ile Mars meteorlarının incelenmesi Mars yüzeyinin esas olarak bazalttan oluştuğunu göstermektedir. Bazı kanıtlar Mars yüzeyinin bir kısmının tipik bazalttan ziyade, yeryüzündeki andezit kayalarının benzeri olabilecek zengin silisyum oluşumlarından meydana geldiğini göstermektedir; fakat gözlemlerdeki veriler bunların silisli cam olduğu şeklinde de yorumlanabilir. Her ne kadar Mars'ın asli manyetik alanı yoksa da, gözlemler gezegen kabuğunun parçalarının vaktiyle iki kutuplu bir manyetik alanın etkisinde bulunmuş olduğunu göstermektedir. Minerallerde gözlemlenen bu paleomanyetizm yeryüzünün okyanus diplerinde bulunan tabakalarındakilere çok benzer özelliklere sahiptir. 1999'da ortaya atılan ve 2005'te Mars Global Surveyor verileriyle yeniden gözden geçirilen bir teoriye göre bu tabakalar, Mars'ta 4 milyar yıl önce, manyetik kutuplaşmanın yani manyetik alanın henüz etkin olduğu dönemde mevcut olan tektonik plakaların kanıtıdır.[42]
+
+Gezegenin iç yapısına ilişkin güncel modellere göre, gezegen, esas olarak demir ve % 14-17 civarında sülfürden oluşan, yarıçapı yaklaşık 1480 km olan bir çekirdek bölgesi içerir. Bu demir sülfür (FeS) bileşiği kısmen akışkandır. Çekirdek, günümüzde etkin olmadığı görülen, gezegendeki birçok tektonik ve volkanik oluşumlardan oluşmuş bir silikat mantosuyla çevrilidir. Gezegenin kabuğunun ortalama kalınlığı 50 km olup, azami kalınlığı 120 km civarındadır.[43] Dünya'nın ortalama kalınlığı 40 km olan kabuğu, her iki gezegenin boyutları göz önüne alındığında Mars'ınkine göre üç misli daha ince kalır.
+
+Mars'ın temel jeolojik devirleri şunlardır:
+
+Nuh Devri: Devre bu ad, Mars'ın güney yarımküresindeki bir bölgenin Nuh'un Toprağı (Noachis Terra) olarak adlandırılması nedeniyle verilmiştir. Mars'ın en eski yüzey oluşumuna ilişkin devirdir, 3,8 milyar yıl öncesi ile 3,5 milyar yıl öncesi arasındaki dönemi kapsar. Nuh Devri yüzeyleri birçok büyük çarpma kraterleriyle oyulmuş haldedir. Tharsis volkanik plato bölgesinin bu devirdeki büyük bir sıvı su baskınıyla oluştuğu sanılmaktadır.
+Hesperian devri: 3,5 milyar yıl öncesi ile 1,8 milyar yıl öncesi arasındaki dönemi kapsar. Bu devir, geniş lav ovalarının oluşumu ile nitelenir.
+Amazon Devri: 1,8 milyar yıl öncesi ile günümüze kadarki dönemi kapsar. Amazon Devri bölgeleri, meteor çarpmalarıyla açılmış kraterleri pek içermez ve tamamen değişiktir. Ünlü Olimpos Dağı bu dönemdeki lav akıntılarıyla oluşmuştur.
+19 Şubat 2008'de Mars'ta muhteşem bir çığ meydana geldi. Mars Reconnaissance Orbiter uzay gemisinin kamerasınca filme kaydedilen görüntülerde 700 m yükseklikteki bir uçurumun tepesinden kopan buz bloklarının ardında toz bulutları bırakarak yuvarlanışları görülüyordu.[44] Son incelemeler ilk kez 1980'lerde ortaya atılmış bir teoriyi desteklemektedir: Bu teoriye göre 4 milyar önce Mars'a Plüton gezegeni boyutlarındaki bir meteor çarpmıştır. Gezegenin kuzey kutup bölgesini kapsadığı gibi, yaklaşık % 40'ını kapsayan Borealis basin adı verilen garip havzanın bu çarpmayla oluştuğu sanılmaktadır.[45][46]
+
+InSight iniş aracından elde edilen verilerin daha ileri analizi, Mars'ın sıvı bir çekirdeğe sahip olduğunu öne sürdü.[47][48] 25 Ekim 2023'te, InSight'tan alınan bilgilerin yardımıyla bilim adamları, Mars'ın kabuğunun altında radyoaktif bir magma okyanusu bulunduğunu bildirdi.[49]
+
+Toprak
+
+Mars Pathfinder tarafından çekilmiş Mars’ın dağınık kaya oluşumlu bir yüzey fotoğrafı
+Haziran 2008'de Phoenix uzay gemisi tarafından gönderilen veriler Mars toprağının hafifçe alkalin olduğunu ve hepsi de organik maddenin gelişmesi için elzem olan magnezyum, sodyum, potasyum ve klorür içerdiğini ortaya koydu. Bilim insanları Mars'ın kuzey kutbuna yakın toprağın kuşkonmaz gibi bitkilerin yetiştirilebileceği bir bahçe oluşturulması için elverişli olduğu sonucuna vardı.[50] Ağustos 2008'de Phoenix uzay gemisi Dünya suyu ile Mars toprağının karıştırılması gibi basit kimya deneylerine başladı ve önceden Mars toprağı konusunda ortaya atılmış birçok teoriyi doğrulayan bir keşifte bulundu: Mars toprağında perklorat tuzlarının izlerini keşfetti. Perklorat tuzlarının varlığı Mars toprağının daha da ilginç bulunmasını sağlamıştı[51] Fakat perklorat tuzlarının varlığının Mars'a taşınan Dünya toprağından, çeşitli örneklerden veya aletlerden kaynaklanmış olma olasılığı da vardı; bu yüzden, kaynağın Mars toprağı olup olmadığından iyice emin olunması için bu konuda daha fazla deneyler yapılması gerekmektedir.[52]
+
+
+2005 yılı Kasım ayı sonunda Mars Exploration Rover A Spirit'in Husband Hill'in zirvesinden inerken çektiği Marstan bir panoramik fotoğraf
+Hidroloji
+
+Cerberus Fossae adı verilen yüzey yarıkları
+1965'te Mariner-4'le gerçekleştirilen ilk Mars alçak uçuşuna kadar, gezegenin yüzeyinde sıvı su olup olmadığı çok tartışılmıştı. Bu tartışma özellikle kutup bölgelerindeki periyodik olarak değişim gösteren, deniz ve kıtaları andıran açık ve koyu renkli lekelerin gözlemlenmiş olmasından kaynaklanıyordu. Koyu renkli çizgiler bazı gözlemciler tarafından uzun zaman sıvı su içeren sulama kanalları olarak yorumlanmıştı. Bu düz çizgi oluşumları sonraki dönemlerde gözlemlenemediğinden optik illüzyonlar olarak yorumlandı. Kısa dönemlerde alçak irtifalarda olabilecek oluşumlar hariç tutulursa, günümüzdeki atmosferik basınç altında Mars yüzeyinde sıvı su mevcut olamaz; ancak geçici sıvı su akışları olabilir.[53][54][55][56] Buna karşılık özellikle iki kutup bölgesinde geniş su buzları mevcuttur.[57] Mart 2007'de NASA, güney kutbu bölgesindeki su buzlarının erimeleri halinde suların gezegenin tüm yüzeyini kaplayacağını ve oluşacak bu okyanusun derinliğinin 11 m. olacağının hesaplandığını açıkladı.[58] Ayrıca gezegende kutuptan 60° enlemine kadar bir buz permafrost mantosu uzanır.[57] Mars'ta kalın kriyosfer tabakasının altında, büyük miktarlarda, sıkışık halde tutulmuş (yüzeye çıkamayan) su rezervlerinin bulunduğu sanılmaktadır. Mars Express ve Mars Reconnaissance Orbiter'dan gelen radar verileri her iki kutupta (Temmuz 2005)[28] ve orta enlemlerde (Kasım 2008)[29] büyük miktarlarda su buzlarının bulunduğunu ortaya koymuştur. Phoenix Mars Lander ise 31 Temmuz 2008'de Mars toprağındaki su buzlarından örnek parçalar almayı başarmıştır.[59]
+
+
+10 Eylül 2005'te Mars Global Surveyor sonda aracı tarafından alınmış bu fotoğraf (sağda) 30 Ağustos 1999'daki fotoğrafta (solda) mevcut olmayan su buzuna benzer beyazımsı bir çökeltinin meydana geldiğini, yani geçici de olsa, yüzeyde sıvı su akışının varlığını ortaya koymaktadır.[53][54]
+Mars tarihinin nispeten erken bir döneminde Valles Marineris Vadisi (4000 km) oluştuğunda su kanallarının oluşmasına neden olan, serbest kalmış yeraltı sularının yol açtığı büyük bir sıvı su baskınının meydana geldiği sanılmaktadır. Bu su baskının biraz daha küçüğü de daha sonra Cerberus Fossae denilen büyük yüzey yarıklarının açıldığı dönemde, yani yaklaşık 5 milyon yıl önce meydana gelmiştir ki, Cerberus Palus bölgesindeki Elysium Planitia’da hâlen görülebilen donmuş denizin bu olayın bir sonucu olduğu sanılmaktadır.[60] Bununla birlikte bölgenin buz akıntılarını[61] andıran lav akıntıları gölcüklerinin oluşabileceği bir morfolojiye de sahip olduğu gözden uzak tutulmamalıdır. Kısa zaman önce Mars Global Surveyor’daki Mars Orbiter’ın yüksek çözünürlüğe sahip kamerasıyla çekilen fotoğraflar Mars yüzeyindeki sıvı suyun tarihi hakkında daha ayrıntılı bilgiler sağlamıştır. İlginçtir ki, bu verilerde Mars’ta dev kanalların, ağacın dallanmasına benzeyen ağ biçimli geniş yolların bulunmasına karşın su akışlarını gösteren daha küçük ölçekli damar ve oluşumlara rastlanamamıştır. Bunun üzerine hava koşullarının bu küçük izleri zamanla yok etmiş olabilecekleri (erozyon) düşünüldü. Mars Global Surveyor uzay gemisiyle edinilen yüksek çözünürlüklü veriler, kraterlerde ve kanyonların duvarları boyunca yüzlerce yarık bulunduğunu ortaya koymuştur. Araştırmalar bu oluşumların genç yaşta olduğunu göstermektedir. Dikkat çeken bir yarığın altı yıl arayla çekilen iki fotoğrafı karşılaştırıldığında yarıkta yeni tortul çökeltilerinin biriktiği fark edilmiştir. NASA’nın Mars Keşif Programı yetkili uzmanlarından Michael Meyer bu tür renkli tortul çökelti oluşumlarına ancak güçlü bir sıvı su akışının yol açabileceği görüşündedir.
+
+
+Opportunity adlı uzay keşif aracı (astromobil) tarafından çekilmiş, Mars yüzeyinde geçmişte sıvı su bulunduğunu gösteren mikroskobik kaya oluşumlarının fotoğrafı
+"Mars Reconnaissance Orbiter" (Mars Yörünge Kaşifi) uydusundan alınan veriler sonucu, Mars'ta sıcak aylarda tuzlu su akıntılarının oluştuğu belirlenmiştir.[33][62]
+
+İster yağıştan (yağmurdan), ister yeraltı su kaynaklarından, ister başka bir kaynaktan kaynaklansın, sonuç olarak Mars'ta su mevcuttur.[63] Öte yandan söz konusu çökelti oluşumlarına donmuş karbondioksitin veya gezegen yüzeyindeki toz akımlarının neden olduğunu ileri süren senaryolar da ortaya atılmıştır.[64][65] Mars yüzeyinde geçmişte sıvı suyun bulunduğunun bir başka kanıtı da yüzeyde saptanan minerallerden gelmektedir: Hematit, goetit gibi mineraller genellikle suyun varlığını işaret eden minerallerdir (goetit serin topraklardaki yegane demir oksittir).[66]
+
+Coğrafya
+
+
+Ay’ın haritasının yapılmasında ilk çalışmalarda bulunanlardan biri olan Johann Heinrich Mädler on yıl süren gözlemlerinden sonra, 1840’ta da ilk Mars haritasını çizdi. İlk areografi uzmanları olan Mädler ve kendisiyle Ay haritasının yapımında da çalışmış arkadaşı Wilhelm Beer, Mars haritasındaki işaretlemelerde, isimler vererek belirlemek yerine, sade bir şekilde, harfler kullanmayı tercih ettiler.[67]
+
+
+Mars’ın ve Güneş Sistemi’nin en yüksek dağı olan, 27.000 metre yükseklikteki Olimpos Dağı'nın (Olympus Mons) Mars’ın yörüngesinden çekilmiş fotoğrafı
+Mars’taki coğrafi oluşumlara Dünya coğrafyasından veya tarihsel ve mitolojik isimler verilmiştir. Mars’ın ekvatoru doğal olarak kendi çevresinde dönmesiyle belirlenmiştir, başlangıç meridyeni ise Dünya’daki Greenwich meridyeni gibi keyfi olarak, 1830’da ilk Mars haritalarının yapımı çalışmasında Mädler and Beer tarafından belirlenmiştir. 1972’de Mariner 9 uzay aracının Mars’le ilgili yeterince veri toplamasından itibaren, Sinus Meridiani’deki (Meridian Bay), sonradan Airy-0 olarak adlandırılan küçük bir krater, eski belirlemeyle uyuşacak tarzda 0.0° boylamı olarak seçildi (Beer ve Mädler tarafından “a” harfi ile işaretlenen boylam).
+
+
+Gezegen fotoğrafının tam ortasındaki devasa kanal, Valles Marineris kanyon oluşumunu göstermektedir.
+Mars’ta deniz olmadığından Olimpos Dağı’nın yüksekliği “ortalama çekim yüzeyi” (İng. mean gravity surface) esas alınarak hesaplanmış ve yüksekliği 27 km olarak saptanmıştır. (Bir başka deyişle, Mars'ta irtifalar atmosfer basıncının 610,5 Pa (6.105 mbar) olduğu seviye esas alınarak hesaplanır. Bu da Dünya'daki deniz seviyesinde mevcut basıncın yaklaşık ‰ 6'sıdır.)[68]
+
+
+Mars'taki 7 mağaranın girişlerinin THEMIS tarafından çekilen fotoğrafı: A-Dena, B-Chloe, C-Wendy, D-Annie, E-Abby (solda) ve Nikki F-Jeanne
+Mars topoğrafyası ilginç bir ikilem göstermesiyle dikkat çeker. Kuzey yarımkürenin lav akıntılarıyla düzleşmiş ovalar içermesine karşın, güney yarımküre eski çarpışmalarla çukurlar ve kraterlerle oyulmuş haldeki bir dağlık arazidir. 2008'de yapılan araştırma ve incelemeler 1980'de ortaya atılmış, Mars'ın kuzey yarımküresine dört milyar yıl önce Ay'ın boyutunun %6,6'sı büyüklükteki bir cismin çarpmış olduğunu ileri süren teoriyi kanıtlar görünmektedir. Bu görüş doğru olduğu takdirde Mars'ın kuzey yarımküresinde 10.600 km uzunluğunda ve 8.500 km genişliğinde bir krater alanının açılmış olması gerekirdi ki, bu, Avrupa, Asya ve Avustralya toprakları bütününe denk bir alandır.[69][70] Mars'ın yüzeyi Dünya'dan görünüşle, farklı albedo'su olan iki tür alana ayrılır. Kızılımsı demir oksit içeren tuz ve kumla kaplı soluk ovalar geçmişte Mars kıtaları olarak yorumlanmış ve bunlara Arabistan Ülkesi (Arabia Terra), Amazon Ovası (Amazonis Planitia) gibi adlar verilmiştir. Koyu renkli oluşumlar ise denizler olarak yorumlanmış ve bunlara Mare Erythraeum, Mare Sirenum ve Aurorae Sinus adları verilmiştir. Dünya'dan görünüşe göre en koyu renkli coğrafi oluşum Syrtis Major’dur.[71]
+
+Everest’in üç misli yüksekliğindeki Olimpos Dağı birçok büyük volkan içeren dağlık Tharsis bölgesindeki, yumuşak eğimli bir sönmüş volkandır. Mars aynı zamanda çarpma kraterlerinin gözlemlendiği bir gezegendir; yarıçapı 5 km ve daha büyük olabilen bu krater oluşumlarının toplam sayısı 43.000 olarak belirlenmiştir.[72] En büyükleri hafif bir albedo oluşumuna sahip, Dünya’dan kolayca görülebilen Hellas çarpma havzasıdır (Hellas Planitia).[73] Hacmi açısından, bir kozmik cismin Dünya’ya oranla daha küçük olan Mars’a çarpma olasılığı, Dünya’ya çarpma olasılığının yarısı kadardır. Bununla birlikte Mars’ın asteroit kuşağına daha yakın olması, bu kuşaktan gelen cisimlerle çarpışma olasılığını çok fazla artırmaktadır. Mars aynı zamanda kısa periyotlu (yörüngeleri Jüpiter’e uzanan) kuyruklu yıldızların çarpmalarına (veya süpürmelerine) da maruz kalmaktadır. Bununla birlikte Ay’ın yüzeyi ile kıyaslandığında, atmosferi kendisine küçük meteorlara karşı koruma sağladığından Mars yüzeyinde daha az krater görülür. Bazı kraterler meteor düştüğünde yerin nemli olduğunu gösteren bir morfolojiye sahiptir.
+
+Valles Marineris adlı ünlü büyük kanyon 4.000 km uzunluğunda ve 200 km genişliğinde olup, 7 km'ye varan bir derinliğe sahiptir. Yani uzunluğu Avrupa’nın uzunluğuna eş olup, gezegenin çevresinin beşte biridir. Büyüklüğünün devasa boyutlarının anlaşılması amacıyla Dünya’daki Büyük Kanyon'un boyutları göz önüne getirilebilir. (Büyük Kanyon 446 km uzunluğunda ve yaklaşık 2 km derinliğindedir.) Bir başka geniş kanyon olan Ma'adim Vallis 700 km uzunluğunda, 20 km genişliğinde ve yer yer 2 km derinliğindedir. Bu kanyonun geçmişte bir sıvı su baskınıyla oluştuğu sanılmaktadır.[74] 2001 Mars Odyssey robotik uzay gemisindeki kısa adı THEMIS (Thermal Emission Imaging System) olan kamera sayesinde Arsia Mons volkanının yamaçlarında 7 muhtemel mağara girişi saptanmıştır.[75] Bunlar günümüzde “yedi kızkardeşler” adıyla bilinmektedirler.[76] Mağara girişlerinin genişliklerinin 100 m ile 252 m arasında değiştiği sanılmakta ve ışık genellikle mağaraların dibine kadar giremediğinden bu mağaraların yeraltında sanılandan daha derin ve geniş bir halde uzandıkları düşünülmektedir. Bunlar içinden tek istisna dibi görünen Dena adlı mağaradır. Mars'ın kuzey kutbu dairesine Planum Boreum ve güney kutbu dairesine Planum Australe adı verilmiştir.
+
+Atmosfer
+
+Mars'taki Victoria Krateri'nin bir görüntüsü
+
+Mars gezegeninde en bol bulunan gazlar – (Curiosity rover, Ekim 2012)
+
+Kuzey yarımkürenin yaz döneminde Mars atmosferinde saptanan metan gazı izleri-NASA
+Mars manyetosferini 4 milyar yıl önce kaybetmiştir. Böylece Güneş rüzgârları Mars'ın iyonosfer tabakasıyla doğrudan etkileşime girerek atmosferi ince halde tutmaktadır. Mars Global Surveyor ve Mars Express’in her ikisi de, iyonize atmosfer parçacıklarının uzaya sürüklendiklerini saptamışlardır.[77][78] Mars atmosferi günümüzde nispeten incedir. Yüzeydeki atmosfer basıncı gezegenin en yüksek kısmında saptanan 30 Pa (0.03 kPa) ile en derin kısmında saptanan 1,155 Pa (1.155 kPa) arasında değişmektedir. Yani ortalama yüzey basıncı 600 Pa’dır (0.6 kPa) ki, bu da Dünya yüzeyinden 35 km yükseklikte rastlanan basınca eştir. Bir başka deyişle Dünya yüzey basıncının %1’inden daha düşük bir değerdir. Mars’taki düşük yerçekiminden dolayı da atmosferinin "ölçek irtifa"sı (İng. scale height) Dünya’nınkinden (6 km) daha yüksek olup, 11 km’dir. Mars yüzeyinde yerçekimi Dünya yüzeyindeki yerçekiminin %38’i kadardır.
+
+Mars atmosferi %95 karbondioksit, %3 nitrojen, %1,6 argondan oluşmakla birlikte, oksijen ve su izleri de taşımaktadır.[79] 1,5 µm yarıçapındaki toz parçacıklarını içeren atmosferi tümüyle tozludur ki, bu, Mars yüzeyinden bakıldığında Mars gökyüzünün soluk bir turuncu-kahverengimsi renkte (İng. tawny) görülmesine neden olmaktadır.[80]
+
+Birçok araştırmacı Mars atmosferinde hacim itibarıyla 30 ppb oranında metanın varlığını saptamışlardır.[81][82] Metan morötesi ışınlarla bozunan ve Mars’ınki gibi bir atmosferde[83] yaklaşık 340 yılda bozunacak kararsız bir gaz olduğundan, bu, gezegende güncel veya kısa zaman öncesine dek mevcut bir gaz kaynağının varlığını göstermektedir. Buna da ancak volkanik etkinlik, kuyruklu yıldız çarpmaları ve metanojenik mikroorganizma türleri neden olabilir. Bununla birlikte kısa zaman önce metanın biyolojik olmayan bir süreçle de üretilebileceği görüşü ortaya atılmıştır.[84]
+
+Kutup bölgelerinde kışın sürekli bir karanlık ve yüzeyde dondurucu bir soğuk hakim olur, bu da atmosferin % 25–30 civarındaki kısmının yoğunlaşmasına ve karbondioksitin “kuru buz” (İng. dry ice) denilen halde katılaşmasına yol açar.[85] Kutuplar kış mevsimi geçip yeniden Güneş ışıklarına maruz kalmaya başladığında, buzlaşmış karbondioksit, hızı saatte 400 km'ye ulaşan müthiş rüzgârlar yaratarak uçmaya başlar. Bu mevsimlik değişimler, büyük miktarlarda toz ve su buharı taşırlar ve Dünya'dakine benzer kırağı ve "sirüs bulutları"nın (saçakbulut) oluşmasına neden olurlar. Su-buzu bulutlarının fotoğrafı Opportunity tarafından 2004'te çekilmiştir.[86]
+
+İklim
+Gezegenler içinde mevsimleri Dünya'nınkilere en çok benzeyen gezegen, kendi çevresinde dönme ekseninin yörüngeye eğikliğinin Dünya'nınkine benzer olması nedeniyle, Mars'tır. Bununla birlikte Mars mevsimlerinin süreleri gezegenin Güneş'e daha uzak olması nedeniyle Dünya'nınkilerin iki mislidir ve “Mars yılı”nın süresi de iki Dünya yılı süresi kadardır. Mars’ın yüzey sıcaklıkları kutup kışı sırasındaki −140 °C (133 K) ile yaz sırasındaki 20 °C (293 K) arasında değişir.[87] Sıcaklık farklarının büyük olması, ince atmosferinin Güneş ısısını yeterince depolayamaması, atmosfer basıncının düşük olması ve toprağın ısı kapasitesinin (İng. thermal inertia) düşük olması gibi nedenlerden ileri gelir.[88]
+
+Mars Dünya’nınki gibi bir yörüngeye sahip olsaydı "eksen eğikliği"nin de benzeşmesi sayesinde, mevsimleri de Dünya'nınkilere daha benzer olacaktı. Bununla birlikte Mars yörüngesinin geniş eksantrikliği ilginç bir sonuç sağlamaktadır. Mars, güney yarımkürede yaz, kuzey yarımkürede kış olduğu zaman günberiye yakındır, güney yarımkürede kış, kuzey yarımkürede yaz olduğu zaman da günöteye yakındır. Bunun sonucunda da güney yarımkürede mevsimlerin daha aşırı farklar göstermesine karşın kuzey yarımkürede mevsimler olması gerekenden daha yumuşak geçerler. Böylece güneyde 30 °C ‘yi (303 K) bulan yaz sıcaklıkları kuzeydeki yaz sıcaklıklarına kıyasla biraz daha fazladır.[89]
+
+Mars aynı zamanda Güneş Sistemi’ndeki en büyük “toz fırtınaları”na sahne olan gezegendir. Bu toz fırtınaları mahalli bir bölgedeki küçük fırtınalar biçiminde olabildiği gibi, tüm gezegeni kaplar büyüklükteki dev fırtınalar biçiminde de olabilmektedir. Bunlar özellikle Mars Güneş’e en yakın konumuna geldiğinde ve küresel sıcaklığın arttığı hallerde oluşmaya eğilimlidirler.[90]
+
+Kutup dairelerinin her ikisi de esas olarak su buzundan oluşmaktadırlar. Ayrıca yüzeylerinde “kuru buz” da mevcuttur. Katılaşan karbondioksit olan “kuru buz” (İng. dry ice) kuzey kutup dairesinde yalnızca kışın yaklaşık bir metre kalınlıkta bir ince tabaka oluşturacak şekilde birikir; güney kutup dairesine ise bu tabaka kalıcıdır ve kalınlığı 8 m.'yi bulur.[91] Kuzey kutup dairesinin yarıçapı kuzey yarımkürenin yazı sırasında 1000 km olup yaklaşık 1.6 milyon 
+k
+m
+3
+ buz içerir. (Grönland buz kitlesinin hacmi 2,85 milyon 
+k
+m
+3
+'tür.) Bu buz tabakasının kalınlığı 2 km'ye ulaşır. Güney kutbu dairesinin yarıçapı ise 350 km olup, buradaki buz kalınlığı 3 km'dir.[92] Buradaki buz kitlesinin hacminin de kuzeydeki kadar olduğu sanılmaktadır.[93] Her iki kutup dairesinde de diferansiyel güneş ısısından kaynaklandığı sanılan, buzların uçması ve su buharının yoğunlaşması olaylarıyla etkileşim içinde bulunan spiral oluşumlar gözlemlenmiştir.[94][95] Her iki kutup dairesi de Mars mevsimlerinin ısı dalgalanmalarına bağlı olarak küçülüp büyürler.
+
+
+Mars Pathfinder tarafından çekilmiş, Mars semalarındaki buz bulutlarının fotoğrafı
+Evrimi
+
+Mars’ın Eylül 2001'deki toz fırtınasından önceki (solda) ve toz fırtınası sırasındaki (sağda) görünümlerinin karşılaştırılması
+Mars'la ilgili son keşifler gezegenin tarihi boyunca çeşitli belirleyici anlar yaşamış olduğunu ortaya koymuştur. Örneğin sıvı su izleri gezegenin atmosferinin vaktiyle bugünkünden daha kalın olduğunu, Kuzey Havzası izleri de çok büyük kütleli bir cisimle büyük bir çarpışma geçirmiş olduğunu ortaya koymaktadır. Gezegenin evrimiyle ilgili muhtemel açıklamalar şunlardır:
+
+Geçmişte büyük bir uydu iç kısmın üzerindeki gelgit etkisiyle kalıcı bir manyetik alanın oluşmasını sağlamış olabilir. Bu alan Mars atmosferini güneş rüzgârlarından korumuş ve yüzeyde sıvı su hareketlerinin meydana gelmesine olanak sağlamış olmalıdır.
+Bu çarpışma bir yarımküresinin kabuğunun kalkmasına ve atmosfer tabakasının tahrip olmasına yol açmış olmalıdır. Mars'a geçmişte kuzey kutbu bölgesinden çarpan bu büyük cisim muhtemelen yörüngesi gelgit gücünün etkisiyle bozulmuş bir uydusu olabilir. Düşen uydunun artık gelgit etkisi olmadığından manyetik alan zayıflamış ve yüzeye çarpan güneş rüzgârları atmosferin yeniden oluşmasını engellemiş olmalıdır.
+
+Gezegende belirli bir kararlılığı sağlayan uydunun yokluğu beş milyon yıllık dengenin yalpalaması ya da bozulması demekti. Dengedeki bu bozulma, kutup bölgelerinin düzenli olarak ısınmasına, buzların bir parça erimesiyle sıvı suların oluşmasına ve dolayısıyla kutup dairesinde çizgilerin meydana gelmesine neden oldu.
+
+Yörünge ve kendi çevresinde dönüş
+
+Mars’ın kuzey kutbu buz bölgesi
+
+Mars’ın yörüngeden çekilmiş, ufukta görülebilen ince atmosferi
+Mars'ın Güneş'ten ortalama uzaklığı yaklaşık 230.000.000 km (1,5 AU), yörünge süresi ise 687 Dünya günüdür.
+
+Mars günü Dünya gününden biraz daha uzun olup, tam olarak 24 saat, 39 dakika ve 35,244 saniyedir. Bir Mars yılı 1.8809 Dünya yılıdır, yani Dünya zaman birimiyle tam olarak 1 yıl, 320 gün ve 18,2 saattir.
+
+Mars'ın eksen eğikliği Dünya'nın eksen eğikliğine çok yakın olup, 25,19 derecedir. Dolayısıyla Mars'ta da Dünya'dakini andıran mevsimler meydana gelir. Fakat Mars mevsimlerinin süreleri Mars'ın yörünge süresinin uzunluğundan dolayı, Dünya mevsimlerinin sürelerinin iki katıdır.
+
+Mars Mayıs 2008'de günöteye Nisan 2009'de günberiye geçmiştir. Bir sonraki günöte tarihi Haziran 2010'dur.
+
+Mars'ın nispi olarak söylenebilecek yörünge eksantrikliği (eksenel kaçıklık, dışmerkezlik) 0,09'dur; Güneş Sistemi'nde yalnızca Merkür bundan daha büyük bir eksantrikliğe sahiptir. Bununla birlikte Mars'ın geçmişte bugünkünden daha dairesel bir yörünge çizdiği bilinmektedir. 1,35 milyon Dünya yılı öncesinde Mars'ın eksantrikliği yaklaşık 0,002 idi, yani Dünya'nın bugünkü eksantrikliğinden de daha azdı.[96]
+
+Mars'ın eksantriklik devresi 96.000 Dünya yılıdır.[97] Bununla birlikte Mars'ın 2,2 milyon yıllık bir eksantriklik devresi daha vardır. Son 35.000 yılda Mars'ın yörüngesinin eksantrikliği diğer gezegenlerin çekimsel etkileri dolayısıyla artmıştır. Mars ve Dünya'nın birbirlerine en yaklaştıkları zamanlarda aralarında bulunan mesafe gelecek 25.000 yılda biraz daha azalacaktır.[98]
+
+Doğal uyduları
+
+Phobos ve Deimos karşılaştırması
+
+Mars ve yörüngesi (kırmızı) ile asteroit kuşağındaki cüce gezegen Ceres'in (sarı) mukayesesi (kuzey tutulum kutbundan görünüşle). Tutulumun güney yörünge parçaları koyu renkle gösterilmiştir. Günberi (q) ve günöte (Q) en yakın geçiş tarihleriyle belirtilmiştir.
+İsim	Çap
+(km)	Kütle
+(kg)	Ortalama yörünge
+yarıçapı (km)	Yörünge süresi
+(saat)
+Phobos	22,2 (27 × 21.6 × 18.8)	1,08×1016	9 378	7,66
+Deimos	12,6 (10 × 12 × 16)	2×1015	23 400	30.35
+Mars'ın düzensiz biçimli, iki küçük doğal uydusu vardır. Kendilerine eski Yunan mitolojisindeki savaş ilahı Ares'e (Romalılar'da Mars) yardım eden çocuklarının adlarından esinlenerek Phobos ve Deimos adları verilmiş, gezegene çok yakın yörüngeler izleyen bu uydular muhtemelen bir Mars truva asteroidi olan 5261 Eureka gibi, gezegenin çekim alanına kapılarak uydu haline gelmiş asteroitlerdir.[99] Fakat hava tabakası olmayan Mars'ın bu iki uyduya nasıl ve ne zaman sahip olduğu tam olarak anlaşılmış değildir. Üstelik bu büyüklükteki asteroitler çok nadirdir, özellikle ikili olanları. Bu büyüklükteki asteroitlere asteroit kuşağının dışında rastlanması durumu daha da garip kılmaktadır.[100]
+
+Her iki uydu da 1877'de Asaph Hall tarafından keşfedilmiştir. Phobos ve Deimos'un hareketleri Mars yüzeyinden bizim 'ay'ımızın Dünya'dan görünüşüne kıyasla çok farklı olarak görünür. Phobos 11 saatte bir, batıdan doğar. Deimos ise, dolanım süresi 30 saat olmakla birlikte, 2,7 günde bir doğar.[101] Her iki uydu da ekvatora yakın dairesel yörüngeler izlerler. Phobos'un yörüngesi Mars'tan kaynaklanan gelgit etkileri nedeniyle giderek küçülmektedir, bu yüzden Phobos yaklaşık 50 milyon yıl içinde Mars'a çarpacaktır.[101]
+
+Yaşam
+
+ALH84001 adı verilen Mars meteoru, bakteri düzeyinde yaşam belirtileri olduğu ileri sürülen mikroskobik oluşumlar göstermektedir.
+
+Mars Global Surveyor (MGS) tarafından çekilmiş fotoğrafta görülen, mahiyeti anlaşılamamış “koyu kumul lekeleri”
+
+“Koyu kumul lekeleri”nin Mars Global Surveyor tarafından çekilen yüksek çözünürlüğe sahip fotoğrafında lekelerin yakın plandan görünümü
+Evrende yaşamın Dünya'daki koşullara benzer koşullar altında ortaya çıkabileceği varsayımından hareketle, günümüzde bir gezegenin yaşanabilirlik (İng. planetary habitability) ölçüsü, yani bir gezegende yaşamın gelişebilme ve sürebilmesinin ölçüsü yüzeyinde su bulunup bulunmamasıyla yakından ilgili görülmektedir. Bu da bir güneş sistemindeki gezegenin güneşine uzaklığının gereken uygun uzaklıkta olup olmamasına bağlıdır. Mars'ın yörüngesinin Dünya'nın yer aldığı bu uygun kuşağın yarım astronomik birim kadar daha uzağında olması, ince bir atmosfere sahip bu gezegenin yüzeyinde suyun donmasına neden olmaktadır. Bununla birlikte gezegenin geçmişindeki sıvı su akışları Mars'ın yaşanabilirlik potansiyeli taşıdığını ortaya koymaktadır. Verilere göre, Mars yüzeyindeki sular yaşam için gerekenden çok daha tuzlu ve çok daha asitlidir.[102]
+
+Gezegenin manyetosferinin olmayışı ve son derece ince bir atmosfere sahip oluşu büyük bir handikaptır. Yüzeyindeki ısı transferi (İng. heat transfer) pek büyük değildir, meteorlara ve güneş rüzgârlarına karşı savunması hemen hemen yok gibidir ve suyu sıvı halde tutacak atmosfer basıncı yetersizdir (dolayısıyla su gaz haline geçer). Verilere göre gezegen geçmişte günümüzdeki haline kıyasla daha yaşanabilir haldeydi. Bütün bu olumsuzluklara rağmen Mars'ta organizmaların olmadığı ya da hiç yaşamamış olduğu söylenemez. Nitekim 1970'lerdeki Viking Programı sırasında Mars toprağındaki mikroorganizmaların saptanması amacıyla Mars'tan getirilen örneklerde bazı pozitif görünen sonuçlar elde edildi. Fakat bu sonuçlar birçok bilim insanının katıldığı bir tartışmaya yol açtı ve kesin bir sonuca ulaşılamadı. Buna karşılık Viking Programı'yla edinilen verilerden yararlanan profesör Gilbert Levin,[103] Rafaël Navarro-González[104] ve Ronalds Paepe yeni bir taksonomik sistem hazırladılar ve bu sistemde Mars'taki yaşam türü Gillevinia straata adı altında ele alındı.[105][106]
+
+Sonraki yıllarda Phoenix Mars Lander tarafından yürütülen deneyler Mars toprağında sodyum, potasyum ve klorür içeren bir alkali bulunduğunu gösterdi.[107] Bu besleyici toprak yaşamı taşımaya gayet elverişliydi, fakat unutulmaması gereken bir sorun daha vardı: Yaşamın yoğun morötesi ışınlardan korunabilmesi.
+
+Nihayet Johnson Uzay Merkezi Laboratuvarı'nda Mars kökenli ALH84001 meteoru üzerinde organik bileşimler saptandı; varılan sonuca göre bunlar Mars üzerindeki ilk yaşam türleriydi.[108][109][110][111] Öte yandan Mars yörüngesindeki uzay gemileri kısa zaman önce düşük miktarlarda metan ve formaldehit saptadılar ki, bunlar da yaşamın varlığını ima eden işaretler olarak yorumlandılar; zira bu kimyasal bileşimler Mars atmosferinde hızla çözünmektedirler.[112][113]
+
+Mars'ta biyolojik kökenli oldukları ileri sürülen oluşumlardan en tanınmışları “koyu kumul lekeleri” adıyla bilinen oluşumlardır. İlk kez Mars Global Surveyor tarafından 1998-1999 yıllarında gönderilen fotoğraflarla keşfedilen “koyu kumul lekeleri” Mars'ın özellikle güney kutup bölgesinde (60°-80°enlemleri arasında) görülebilen, buz tabakasının üzerinde veya altında beliren, mahiyeti henüz anlaşılamamış oluşumlardır. Mars ilkbaharının başlarında belirmekte ve kış başlarında yok olmaktadırlar. Bunların kış boyunca buz tabakasının altında kalan fotosentetik koloniler, yani fotosentez yapan ve yakın çevrelerini ısıtan mikroorganizmalar oldukları ileri sürülmektedir.[114][115][116][117][118][119] Ayrıca bilim insanları, Mars'ta yaşam koşullarını sağlayabilecek bir ortam oluşturmak amacıyla yapay fotosentez ile ilgili çalışmalar yapmaktadırlar.[120]
+
+28 Eylül 2015'te Mars'ta sıvı halde tuzlu su bulunduğu açıklanmıştır. Tuzlu suyun bulunması ile birlikte, bilim insanları Mars'ta yaşam bulma olasılığının da arttığını ifade etmişlerdir.[121]
+
+Keşif
+Ana madde: Mars'ın keşfi
+Mars'a günümüze dek, gezegenin yüzeyini, iklimini ve jeolojisini incelemek üzere, ABD, Avrupa ülkeleri, Japonya ve SSCB tarafından düzinelerce uzay gemisi (İng. spacecraft), uydu/yörünge aracı (İng. orbiter), iniş aracı/uzay gemisi (İng. lander) ve sonda/uzay keşif aracı (İng. rover) gibi çeşitli uzay araçları gönderilmiştir. Fakat bu uzay gemisi gönderme denemelerinin yaklaşık üçte ikisi araçlar ya görevlerini tamamlayamadan ya da görevlerine daha başlayamadan bilinen veya bilinmeyen nedenlerle başarısızlıkla sonuçlanmıştır.
+
+Tamamlanmış keşif projeleri
+
+Phoenix'in temsilî inişi
+Görevini tamamlama konusunda ilk başarı 1964'te NASA tarafından gönderilen Mariner-4'ten gelmiştir. Yüzeye ilk başarılı inişler ise SSCB'nin Mars Probe Projesi kapsamında 1971'de fırlattığı Mars-2 ve Mars-3 tarafından gerçekleştirilmiş, fakat her iki araçla irtibat, inişlerinden kısa bir süre sonra kesilmiştir. Sonraki yıllarda NASA Viking Projesi'ni başlattı ve 1975'te her biri birer "iniş aracı" taşıyan iki "uydu aracı" fırlatıldı. Her iki araç 1976'da başarıyla iniş yaptılar. Gezegende Viking-1 altı yıl, Viking-2 ise üç yıl kaldı. Bunlar Mars'ın ilk renkli fotoğraflarını gönderdiler;[122] gezegenin yüzeyinin haritasının çıkarılması amacıyla gönderdikleri fotoğraflara günümüzde bile zaman zaman başvurulmaktadır.
+
+Sovyetler 1988'de Mars'a gezegeni ve doğal uydularını incelemek üzere Phobos-1 ve Phobos-2 adlı sonda araçları gönderdiler. Phobos-1'le irtibat Mars yolundayken kesilmiş olmasına karşın, Phobos-2 fotoğraflar göndermede başarılı oldu. Fakat Phobos-2'de tam Phobos adlı doğal uydunun yüzeyine iki iniş aracını salmak üzereyken başarısızlığa uğradı.
+
+Mars Observer uydusunun 1992'deki başarısızlığından sonra NASA tarafından 1996'da Mars Global Surveyor fırlatıldı. Görevinde tümüyle başarılı oldu. Harita çıkarma görevini 2001'de tamamladı. Kasım 2006'da üçüncü uzatılmış görevi sırasında sonda aracıyla irtibat kesildi, uzayda 10 yıl çalışır halde kalmayı başardı. NASA Surveyor'ın fırlatılmasından bir ay sonra da Mars Pathfinder'ı fırlattı. Bu, robotik bir keşif aracı olan Sojourner'ı taşıyordu. 1997 yazında Mars'taki Ares Vallis bölgesine iniş yaptı. Bu proje de başarıyla sonuçlandı.[123]
+
+Mars'la ilgili son tamamlanmış görevde 4 Ağustos 2007'de fırlatılan iniş yeteneğine sahip Phoenix uzay gemisi kullanılmıştır. Araç 25 Mayıs 2007'de Mars'ın kuzey kutbu bölgesine iniş yaptı.[124] 2,5 m.'ye uzanan robot koluyla Mars toprağını bir metre kazabilecek kapasitede olup, mikroskobik bir kamerayla donatılmıştı. Bu mikroskobik kamera insan saçının binde biri kadar inceliği ayırt edebilecek bir hassasiyete sahipti. 15 Haziran 2008'de indiği yerde su buzlarını keşfetti.[125][126] Görevini 10 Kasım 2008'de tamamladı.
+
+Rusya ve Çin'in ortak projesi olan Phobos-Grunt projesiyle Mars'ın uydusu Phobos'tan örnekler toplanarak analiz için Dünya'ya geri getirilmesi planlanıyordu. Ancak bu sonda 9 Kasım 2011'de fırlatılmasının ardından bozulmuş, 15 Ocak 2012'de Dünya'ya düşerek imha olmuştur.
+
+Sürdürülen keşif projeleri
+
+Spirit adlı sonda aracı
+2001'de NASA Eylül 2010'a kadar görevini sürdürmesi planlanan ve hâlen görevini başarıyla yerine getiren Mars Odyssey uydu aracını fırlattı.[127] Aracın Gamma Işını Spektrometresi, regolit incelemesi sırasında ilginç miktarlarda hidrojen tespit etti.[128]
+2003'te Avrupa Uzay Ajansı (ESA), Mars Express Projesi kapsamında Mars Express Orbiter adlı uydu aracı ile Beagle-2 adlı iniş aracını fırlattı. Beagle-2 iniş sırasında başarısızlığa uğradı ve Şubat 2004'te kaybolduğuna dair bir açıklama yapıldı.
+ESA'nın Beagle-2'yi fırlattığı yıl NASA Spirit ve Opportunity adlarında iki keşif sondasını fırlattı. Her ikisi de görevini başarıyla yerine getirdi. Bu çalışmalarla Mars'ta en azından geçmişte sıvı suyun bulunduğu kesinlik kazanmıştır. 2004 yılında Mars'ın kuzey kutbuna inen ve görev süresi 6 yıl olarak belirtilen Opportunity, bilim insanlarını şaşırtan bir performansla hâlen bütün fonksiyonlarını en üst düzeyde kullanarak Mars görevine devam etmektedir.[129]
+2004'te Planetary Fourier Spectrometer ekibi Mars atmosferinde metan saptadıklarını açıkladı.
+NASA 12 Ağustos 2005'te Mars Reconnaissance Orbiter sonda aracını fırlattı, 10 Mart 2006'da yörüngeye oturan araç iki yıl boyunca bilimsel incelemelerde bulundu. Araç aynı zamanda gelecekteki projeler için en uygun iniş platformlarını bulmak üzere Mars toprağı ve iklimini incelemekle görevlidir.
+ESA Haziran 2006'da Mars'ta “kutup ışıkları” olayını saptadıklarını açıkladı.[130] Vesta ve Ceres'i incelemek üzere gönderilen Dawn uzay gemisinin Şubat 2009'da Mars'a ulaştı.
+Mars Bilim Laboratuvarı adlı keşif sondası (curiosity) "merak" Kasım 2011'de fırlatıldı. Sonda 2012 Ağustos'unda Mars'ın Gale kraterine yumuşak iniş yaptı. Yapması planlanan deneyler arasında kayalar üzerinde kimyasal lazer yardımıyla uzaktan (azami 13 m.) çalışarak örnekler toplaması da bulunmaktadır.
+
+Mars'a inişi sırasında vinci tarafından çekilen fotoğraf Perseverance
+
+Ingenuity
+09 Şubat 2021'de BAE, Orta Doğu'da gezegenler arası bir uzay görevine başlayan ilk ülke oldu.[131]
+NASA 17 Temmuz 2020'de Mars'a yanında Ingenuity adlı helikopteri taşıyan Perseverance adlı aracı gönderdi. Perseverance 18 Şubat 2021 tarihinde Mars'a iniş yaptı.
+Ingenuity adlı helikopter 19 Nisan 2021 tarihinde Mars üzerinde uçtu.[132] Dünya dışında uçan ilk helikopter oldu.
+Gelecekte uygulanacak projeler
+ESA 2013'te Mars toprağındaki organik molekülleri araştırmak üzere ExoMars adlı sonda aracını fırlatmayı planlamıştır.[133] ESA, ExoMars gezici (rover) aracını ve yüzey platformunu, Ağustos ve Ekim 2022 arasında başlatacağını duyurdu.[134] ESA, ExoMars projesini 17 Mart 2022 tarihinde kalıcı olarak askıya aldı.[135]
+15 Eylül 2008'de NASA Mars atmosferi hakkında bilgi edinilmesini sağlamak üzere 2013'te MAVEN adı verilen robot programını uygulamaya koyacağını açıklamıştır.[136]
+Fin-Rus ortak projesi olan MetNet projesinde, gezegenin atmosferik, fiziksel ve meteorolojik yapısını yeterince inceleyebilmek için yaygın bir gözlem ağı kurmak üzere on kadar küçük taşıtın Mars yüzeyine gönderilmesi planlanmıştır.[137] Öncü görevinde bulunacak ilk iniş araçlarının 2009'da ya da 2011'de fırlatılması planlanmıştır.[138]
+NASA ve Lockheed Martin şirketi önce Ay'a (2020'de), ardından Mars'a insan taşıması planlanan Orion adı verilen uzay gemisi için çalışmalara başladılar. 28 Eylül 2007'de NASA başkanı Michael D. Griffin NASA tarafından Mars'a yollanacak ilk insanın 2037'de Mars'ta olacağını açıkladı.[139]
+Nasa, Marsa insan göndermek için ADEPT adında 1704 derece ısıya dayanıklı materyal geliştiriyor. Bu materyalin Mars atmosferine giriş için ve Mars'ta kurulacak seranın yapımında kullanılacağı açıklandı.[140]
+ESA Mars'a insan göndermelerinin 2030 ve 2035 yılları arasında yer alacağını umduklarını açıkladı.[141]
+Mars One adlı proje ile de insan bulunduran araçlarla koloni kurulması ön görülüyor.[142]
+
+Mars'tan Güneş’in batışı manzarası. Fotoğraf Gusev Krateri'nden Spirit adlı uzay keşif sonda aracınca 19 Mayıs 2005'te çekilmiştir.
+Mars’ta astronomi gözlemleri
+Çeşitli uydu araçlarının, iniş araçlarının ve sonda araçlarının Mars'taki varlıkları sayesinde günümüzde astronomi araştırmaları Mars gökyüzünden de yapılabilmektedir. Bunun pek çok yönden avantajları bulunmaktadır. Mars'ın doğal uydularından Phobos doğal olarak Mars'tan daha iyi gözlemlenebilmektedir (dolunayın üçte biri açısal çapta görülür). Diğer doğal uydu olan Deimos ise Mars yüzeyinden az çok bir yıldızı andırır tarzda görünür; Dünya'dan Venüs'ün görünüşüne kıyasla, Venüs'ten hafifçe daha parlaktır.[143]
+
+Öte yandan Dünya'da iyi bilinen, kutup ışıkları, meteorlar gibi birçok fenomen artık Mars yüzeyinde de gözlemlenebilmektedir.[144] Dünya'nın Mars ile Güneş arasına girecek ve Güneş üzerinde bir leke oluşturacak şekilde Güneş önünden geçişi Mars'tan 10 Kasım 2084'te izlenebilecektir. Mars'tan aynı şekilde Merkür ve Venüs'ün transit geçişi (bir kütlenin başka bir kütlenin önünden geçmesinin gözlemlenebildiği geçiş) ve Deimos'un kısmi güneş tutulmaları izlenebilir.
+
+Görünüş ve "karşı konum"lar
+
+Mars’ın 2003'te Dünya'dan görünüşle hazırlanan görünürdeki “geri devim”i (tersinir hareketi)
+
+Mars’ın 2003 yılında küçük bir teleskoptan görünüşü esas alınarak hazırlanmış dönme hareketi
+Çıplak gözle bakıldığında Mars genellikle, farklı olarak sarı, turuncu ya da kırmızımsı renklerde görünür. Parlaklığı da, yörüngesindeki yolculuğu sırasındaki konumlarına bağlı olarak, Dünya'dan görünen diğer gezegenlerden daha fazla değişiklik gösterir. Görünürdeki kadiri “kavuşum konumu"ndaki +1,8'den “günberi karşı konumu”ndaki −2,9 aralığında değişir.[34] Kimi konumlarında güneşin güçlü ışığından dolayı görünmez hale gelir. 32 yılda iki kez – Temmuz ve Eylül sonunda – en uygun konuma gelir. Mars teleskopla bakıldığında bolca yüzey ayrıntısı sunan bir gezegendir, özellikle kutuplardaki buzul bölgeleri elverişsiz koşullarda bile belirgin olarak görülürler.[145]
+
+Mars'ın Dünya'ya en yakın olduğu konum karşı konum olarak bilinir. “Kavuşum dönümü” (İng. synodic period) olarak bilinen iki “karşı konum” arasındaki süre Mars için 780 gündür. Yörünge eksantriklikleri nedeniyle bu sürede 8,5 güne varan oynamalar olabilir.
+
+Dünya'ya en yaklaştığı zamanlarda Dünya ile Mars arasındaki en kısa uzaklık, gezegenlerin eliptik yörüngelerine bağlı olarak 55.000.000 km ile 100.000.000 km arasında değişir.[34] Önümüzdeki Mars “karşı konum”u 29 Ocak 2010'da meydana gelecektir. Mars “karşı konum” pozisyonuna yaklaştığında “geri devim “ (tersinir hareket, İng. retrograde motion) periyodu başlar.
+
+27 Ağustos 2003 günü, saat 9:51:13'te (UT) Mars son 60.000 yıl boyunca Dünya'ya en yaklaştığı konuma geldi. Bu konumunda Dünya ile arasındaki uzaklık 55.758.006 km (0,372719 AU) idi. Bu olay Mars'ın karşı konumundan bir gün, günberisinden yaklaşık üç gün farkla meydana geldiğinden Mars Dünya'dan kolaylıkla izlenebildi.
+
+Yapılan hesaplamalara göre, Mars'ın Dünya'ya bu denli yaklaşmasının söz konusu olduğu son tarih M.Ö. 57.617 yılıdır, bir sonraki tarih ise 2287 yılıdır. 24 Ağustos 2208'deki yakınlaşmada ise iki gezegen arasındaki uzaklığın yalnızca 0.372254 AU olacağı hesaplanmıştır.
+
+Gözlem tarihi
+
+Dünya'yı merkez alan, tutulum üzerinden 2003-2018 Mars "karşı konum"larının görünüşü
+
+Giovanni Schiaparelli tarafından yapılan Mars haritası
+Mars'ın eski uygarlıklarla başlayan gözlem tarihinin özellikle, her iki yılda bir meydana gelen, gezegenin Dünya'ya yaklaştığı ve dolayısıyla görünürlüğünün arttığı “karşı konum”larına dayandığı görülür. Ayrıca tarihsel kayıtlarda her 15-17 yılda bir meydana gelen,[146] fark edilebilen günberi “karşı konum”larına da yer verildiği görülmektedir; çünkü Mars günberiye yaklaştığında Dünya'ya da yaklaşmaktadır.
+
+Batı tarihinde Mars gözlemlerine ilişkin pek fazla kayıt olduğu söylenemez. Aristo Mars gözlemlerini tarif eden ilk yazarlardan biri olmuştur. Mars'ın 13 Ekim 1590'da Venüs tarafından “örtülme”sini (İng. Occultation) Heidelberg'te M. Möstlin kaydetmiştir.[147] Nihayet 1609'da Mars Galile tarafından gözlemlendi. Bu aynı zamanda Mars'ın bir teleskop aracılığıyla yapılan ilk gözlemiydi.
+
+Mars kanalları
+19. yy.'da teleskobun yaygınlaşması gök cisimlerinin tanımlanmasında belirli bir düzeye gelinmesini sağladı. 5 Eylül 1877'de Mars'ın bir günberi karşı konumu meydana geldi. O yıl İtalyan astronom Giovanni Schiaparelli Milano'da ilk ayrıntılı Mars haritalarını çıkarmak üzere 22 cm.'lik bir teleskop kullandı. Gözlemlerinde Mars yüzeyinde kendisinin “kanallar” adını verdiği, günümüzde kimilerince “optik illüzyon” olarak açıklanan birtakım oluşumlar saptadı ve bunları hazırladığı Mars haritalarına işaretledi. Mars yüzeyinde gözlemlediği bu uzun doğrusal hatlara Dünya'daki ünlü nehirlerin adlarını verdi.[148][149]
+
+Bu gözlemlerden etkilenen şarkiyatçı Percival Lowell 300 mm. 450 mm.'lik teleskoplara sahip bir gözlemevi kurdu. Gözlemevi Mars'ın keşfine ağırlık verdi. Mars'ın pozisyonları bakımından 1894 yılı son uygun fırsattı. Lowell Mars ve Mars'ta yaşam üzerine kamuda büyük bir yankı uyandıran kitaplar yayımladı. “Kanallar” dönemin en büyük teleskoplarını kullanan Henri Joseph Perrotin ve Louis Thollon gibi başka astronomlarca da saptanmıştı. Sonraki yıllarda daha büyük teleskoplarla yapılan gözlemler sonucunda, boyları önceden belirtildiği kadar uzun olmamakla doğrusal kanalların bulunduğu doğrulandı.
+
+
+Lowell tarafından 1914'ten önce yapılan gözlemlere göre hazırlanmış Mars kanalları
+Fakat daha sonra, 1909'da Flammarion, 840 mm.'lik bir teleskopla yaptığı gözlemler sonucunda, düzensiz bazı izler gözlemlemekle birlikte sözü edilen kanallara rastlamadığını açıkladı.[150] 1960'lı yıllara gelindiğinde farklı yaşam biçimleri olan Marslılar hakkında çeşitli senaryolar içeren bir sürü makale ve kitap yayımlanmış bulunuyordu.[151] NASA'nın Mariner Projesi kapsamında gönderdiği uzay gemisinin Mars'a ulaşmasından sonra bu tür senaryolar azalmış ve şekil değiştirmiştir. Örneğin bu kez, Marslılar'in bir başka boyutta ya da frekansta oldukları, gezegenlerine inilse de algılanamayacakları yönünde yeni senaryolar üretildi.
+
+Kültürde
+Mars’ın çeşitli adları
+Bu gezegene Batı kültüründe Mars adının verilmesi, eski Yunan mitolojisinde savaş ilahı olan Ares'e Roma mitolojisinde tekabül eden ilahın adının Mars olmasından ileri gelir.[152] Mars'a çeşitli dillerde verilmiş adlardan bazıları şunlardır:
+
+Babil mitolojisinde Mars, gezegenin kızılımsı görünüşünden olsa gerek, ateş ve yıkım ilahı Nergal'in adıyla ifade edilirdi.[153]
+Eski Yunanlar Nergal'i Ares'e denk tuttukları zaman bu gezegene Areos aster (Ἄρεως ἀστἡρ), yani “Ares'in yıldızı” adını verdiler.[154] Daha sonra Ares ile Mars ilahlarının özdeş kılınmasıyla gezegen Romalılar'da stella Martis, yani “Mars'ın yıldızı” ya da kısaca Mars adını aldı. Eski Yunanlarda Mars'ın bir başka adı “ateşli, ateşten ” anlamına gelen Pyroeis (Πυρόεις) idi.[155]
+Mars'a Hindu mitolojisinde Mangala (मंगल),[156][157][158] Sanskrit dilinde ise, Koç Burcu ve Akrep Burcu işaretlerine sahip olan ve okült bilimleri öğreten savaş ilahından dolayı Angaraka denir.[159]
+Mars eski Mısırlılar'da “kızıl Horus”[160] anlamında "Ḥr Dšr";;;; adını almıştır.
+İbranicede Mars'a “kızaran” anlamında Ma'adim (מאדים) denir ki, Mars'taki en büyük kanyona da bu ad (Ma'adim Vallis) verilmiştir.[161]
+Gezegenin Arapçadaki adı El-Mirrih'tir, oradan da Türkçeye Merih olarak geçmiştir. Eski Türkler'de Mars'a Sakit adı verilirdi.
+Urdu ve Acem dillerinde de Merih (مریخ) olarak telaffuz edilir. Merih teriminin etimolojik kökeni bilinmemektedir. Eski İranlılar'da ise gezegene "iman ilahı"yla ilgili olarak Bahram (بهرام.) adı verilirdi.[162]
+Çin, Japon, Kore ve Vietnam kültürlerinde Mars eski Çin mitolosindeki beş unsurdan ateşle ilişkilendirilerek “ateş yıldızı” (火星) adıyla geçer.[163]
+♂
+♂
+Mars'ın sembolü astrolojik sembolünden yararlanılarak hazırlanmış bir sembol olup, bir daire ve küçük bir oktan oluşur. Bu, aslında, savaş ilahı Mars'ın kalkan ve mızrağının stilize bir temsilidir. Biyolojide de eril cinsiyeti göstermede kullanılan bu sembol, simyada karakteristik rengi kırmızı olan Mars'ın hükmettiği demir elementini simgeler; Mars da kırmızımsı rengini demir oksite borçludur.[164][165]
+
+“Zeki Marslılar”
+
+Cydonia bölgesinde insan suratına benzetilen, doğal olmayabileceği iddia edilen oluşum. Viking-1,1976
+
+İnsan suratına benzetilen oluşum yakınlarında doğal olmayabileceği iddia edilen piramit benzeri oluşumlar
+Mars'ta zeki bir yaşam olabileceği konusunda 19 ve 20. yüzyıllarda, özellikle Mars'ın modern uzay araçlarınca incelenmesinden önce çeşitli iddialarda bulunulmuştur. Bu iddialardan bazıları şöyle özetlenebilir:
+
+19. yy. sonlarındaki popüler görüşe göre Mars zeki Marslılar'ca meskundu. Schiaparelli'nin gözlemlediği kanallar ile Percival Lowell'ın kitapları insanlarda şu kavramın doğmasına neden olmuştu: Mars soğuk, çorak bir gezegen olmakla birlikte burada sulama çalışmaları yapan eski uygarlıklar mevcuttu.[166]
+1899 Colorado Springs Laboratuvarı'nda alıcılarını kullanarak atmosferdeki radyo gürültülerini incelemeye çalışan mucit Nikola Tesla, sonradan bir başka gezegenden, muhtemelen Mars'tan gelmekte olduğunu iddia ettiği, tekrarlanan sinyaller saptadı. Bu düşüncesini 1901'deki bir konuşmasında açıkladı.[167] Lord Kelvin, Tesla'nın Dünya-dışı yaşamla ilgili varsayımlarını önceleri desteklemişse de, sonradan reddetmiştir.[168][169]
+1901'de ise Harvard College Gözlemevi müdürü Edward Charles Pickering, New York Times'taki bir makalede Arizona'daki Lowell Gözlemevi'nden Mars'tan irtibat kurma girişimlerinin olduğunu doğrulayıcı bir telgraf almış bulunduğunu açıkladı.[170]
+20. yy.'ın son çeyreğinde Mars'a giden uzay araçları Mars'ta “zeki yaşam” ürünü olabilecek ikamet yapıları olmadığını ortaya koyduğunda, bu kez, Marslılar konusunda yeni görüşler ileri sürüldü. Bunlardan bazılarına göre, Marslılar farklı bir boyutta yaşamaktaydılar, kimilerine göre de Mars'ta saptanan insan suratı ve piramitler biçimindeki oluşumlar doğal oluşumlar değildiler.[171][172][173][174]
+Bilimkurgu
+Bilimkurguda Mars kızıl renkte temsil edilmiş ve ilk zamanlardaki bilimsel spekülasyonlar doğrultusunda zeki canlılarca meskun olarak canlandırılmıştı. Marslılar'a ilişkin ilk bilimkurgu senaryoları içinde en tanınmışı H.G. Wells'in 1898'de yayımlanan, ölmekte olan gezegenlerinden kaçan Marslılar'ın Dünya'yı istila etmesini konu alan Dünyalar Savaşı'dır. Kitap, 1938'de radyoya, daha sonra sinemaya uyarlandı.[175]
+
+Mars ya da Marslılar'a ilişkin diğer bilimkurgu eserlerinin arasında şunlar sayılabilir:
+
+The Martian Chronicles (hikâye), Ray Bradbury.
+Barsoom (hikâyeler serisi), Edgar Rice Burroughs.
+Marvin the Martian (çizgi film), Warner Brothers.
+Gulliver'in Gezileri, Jonathan Swift.
+Mars Trilogy (hikâyeler serisi), Kim Stanley Robinson.
+We Can Remember It for You Wholesale (hikâye), Philip K. Dick. (Bu hikâyeden uyarlanan Total Recall isimli film de bulunmaktadır.)
+Babylon 5 (televizyon dizisi).
+Gerçeğe Çağrı (sinema filmi).
+Marslı (bilimkurgu romanı), Andy Weir.
+Harita bağlantıları
+Mars Nomenclature 21 Şubat 2006 tarihinde Wayback Machine sitesinde arşivlendi.
+PDS Map-a-planet
+Viking Photomap 24 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi.
+MOLA (topographic) map
+Notlar
+↑ Işık filtreleri sırasıyla kırmızı, yeşil ve maviye karşılık gelen 635 nm, 546 nm ve 437 nm'dir.
+1 2 3 En uygun elipsoit
+↑ Eski Türkçede Bakır Sokım,[23] Merih[24]
+Kaynakça
+↑ Simon, J.L.; Bretagnon, P.; Chapront, J.; Chapront-Touzé, M.; Francou, G.; Laskar, J. (Şubat 1994). "Numerical expressions for precession formulae and mean elements for the Moon and planets". Astronomy and Astrophysics. 282 (2). ss. 663-683. Bibcode:1994A&A...282..663S.
+1 2 3 4 5 6 7 8 9 10 11 12 13 Williams, David (2018). "Mars Fact Sheet". NASA Goddard Space Flight Center. 17 Mart 2020 tarihinde kaynağından arşivlendi. Erişim tarihi: 22 Mart 2020.; Ortalama Anomali (derece) 19.412 = (Ortalama Boylam (derece) 355.45332) – (Günberi Boylamı (derece) 336.04084)  Bu madde, bu kaynaktan alınan kamu malı olan bir metni içermektedir.
+1 2 3 Allen, Clabon Walter; Cox, Arthur N. (2000). Allen's Astrophysical Quantities. Springer Science & Business Media. s. 294. ISBN 978-0-387-95189-8. 1 Mart 2024 tarihinde kaynağından arşivlendi. Erişim tarihi: 18 Mayıs 2022.
+↑ Souami, D.; Souchay, J. (Temmuz 2012). "The solar system's invariable plane". Astronomy & Astrophysics. 543: 11. Bibcode:2012A&A...543A.133S. doi:10.1051/0004-6361/201219011 Özgürce erişilebilir. A133.
+↑ "HORIZONS Batch call for 2028-Feb-11 perihelion" (Perihelion occurs when rdot flips from negative to positive). Solar System Dynamics Group, Jet Propulsion Laboratory. Erişim tarihi: 19 Nisan 2026.
+1 2 3 4 Seidelmann, P. Kenneth; Archinal, Brent A.; A'Hearn, Michael F.; ve diğerleri. (2007). "Report of the IAU/IAG Working Group on cartographic coordinates and rotational elements: 2006". Celestial Mechanics and Dynamical Astronomy. 98 (3). ss. 155-180. Bibcode:2007CeMDA..98..155S. doi:10.1007/s10569-007-9072-y. ISSN 0923-2958.
+↑ NASA/JPL Planets and Pluto: Physical Characteristics 6 Mayıs 2020 tarihinde Wayback Machine sitesinde arşivlendi. Son güncelleme 29 Mayıs 2020
+↑ Grego, Peter (6 Haziran 2012). Mars and How to Observe ItÜcretsiz kayıt gerekli. Springer Science+Business Media. s. 3. ISBN 978-1-4614-2302-7 – Internet Archive vasıtasıyla.
+1 2 3 Lodders, Katharina; Fegley, Bruce (1998). The planetary scientist's companion. Oxford University Press US. s. 190. ISBN 0-19-511694-1.
+1 2 Konopliv, Alex S.; Asmar, Sami W.; Folkner, William M.; Karatekin, Özgür; Nunes, Daniel C.; ve diğerleri. (Ocak 2011). "Mars high resolution gravity fields from MRO, Mars seasonal gravity, and other dynamical parameters". Icarus. 211 (1). ss. 401-428. Bibcode:2011Icar..211..401K. doi:10.1016/j.icarus.2010.10.004.
+↑ Hirt, C.; Claessens, S. J.; Kuhn, M.; Featherstone, W. E. (Temmuz 2012). "Kilometer-resolution gravity field of Mars: MGM2011" (PDF). Planetary and Space Science. 67 (1): 147-154. Bibcode:2012P&SS...67..147H. doi:10.1016/j.pss.2012.02.006. hdl:20.500.11937/32270 Özgürce erişilebilir. ISSN 0032-0633. 1 Mart 2024 tarihinde kaynağından arşivlendi25 Ağustos 2019.
+↑ Jackson, Alan P.; Gabriel, Travis S. J.; Asphaug, Erik I. (1 Mart 2018). "Constraints on the pre-impact orbits of Solar system giant impactors". Monthly Notices of the Royal Astronomical Society. 474 (3): 2924-2936. arXiv:1711.05285 Özgürce erişilebilir. doi:10.1093/mnras/stx2901 Özgürce erişilebilir. ISSN 0035-8711. 23 Nisan 2022 tarihinde kaynağından arşivlendi23 Nisan 2022.
+↑ Allison, Michael; Schmunk, Robert. "Mars24 Sunclock — Time on Mars". NASA GISS. 24 Ocak 2017 tarihinde kaynağından arşivlendi. Erişim tarihi: 19 Ağustos 2021.
+1 2 Archinal, B. A.; Acton, C. H.; A'Hearn, M. F.; Conrad, A.; Consolmagno, G. J.; Duxbury, T.; Hestroffer, D.; Hilton, J. L.; Kirk, R. L.; Klioner, S. A.; McCarthy, D.; Meech, K.; Oberst, J.; Ping, J.; Seidelmann, P. K. (2018). "Report of the IAU Working Group on Cartographic Coordinates and Rotational Elements: 2015". Celestial Mechanics and Dynamical Astronomy. 130 (3): 22. Bibcode:2018CeMDA.130...22A. doi:10.1007/s10569-017-9805-5. ISSN 0923-2958.
+↑ Mallama, A. (2007). "The magnitude and albedo of Mars". Icarus. 192 (2). ss. 404-416. Bibcode:2007Icar..192..404M. doi:10.1016/j.icarus.2007.07.011.
+↑ "Atmospheres and Planetary Temperatures". American Chemical Society. 18 Temmuz 2013. 27 Ocak 2023 tarihinde kaynağından arşivlendi. Erişim tarihi: 3 Ocak 2023.
+1 2 "Mars Exploration Rover Mission: Spotlight". Marsrover.nasa.gov. 12 Temmuz 2007. 2 Kasım 2013 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Ağustos 2012.
+↑ Sharp, Tim; Gordon, Jonathan; Tillman, Nola (31 Ocak 2022). "What is the Temperature of Mars?". Space.com. 22 Nisan 2020 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Mart 2022.
+1 2 Hassler DM, Zeitlin C, Wimmer-Schweingruber RF, Ehresmann B, Rafkin S, Eigenbrode JL, Brinza DE, Weigle G, Böttcher S, Böhm E, Burmeister S (24 Ocak 2014). "Mars' Surface Radiation Environment Measured with the Mars Science Laboratory's Curiosity Rover". Science. 343 (6169): 1244797. Bibcode:2014Sci...343D.386H. doi:10.1126/science.1244797 Özgürce erişilebilir. hdl:1874/309142 Özgürce erişilebilir. PMID 24324275.
+↑ Mallama, Anthony; Hilton, James L. (Ekim 2018). "Computing apparent planetary magnitudes for The Astronomical Almanac". Astronomy and Computing. 25: 10-24. arXiv:1808.01973 Özgürce erişilebilir. Bibcode:2018A&C....25...10M. doi:10.1016/j.ascom.2018.08.002.
+↑ "Encyclopedia - the brightest bodies". IMCCE. 24 Temmuz 2023 tarihinde kaynağından arşivlendi. Erişim tarihi: 29 Mayıs 2023.
+↑ Barlow, Nadine G. (2008). Mars: an introduction to its interior, surface and atmosphere. Cambridge planetary science. 8. Cambridge University Press. s. 21. ISBN 0-521-85226-9.
+1 2 Ercilasun, Ahmet B.; Akkoyunlu, Ziyat (2014). Dȋvânu Lugâti't-Türk : giriş-metin-çeviri-notlar-dizin. Türk Dil Kurumu Yayınları. s. 571. ISBN 978-975-16-2837-4.
+1 2 3 "mars". TÜBA. 8 Mayıs 2020 tarihinde kaynağından arşivlendi.
+↑ Ashley Yeager (July 19, 2008). "Impact May Have Transformed Mars 17 Ekim 2012 tarihinde Wayback Machine sitesinde arşivlendi.". ScienceNews.org.
+↑ Ian Sample (June 26,2008). "Cataclysmic impact created north-south divide on Mars 28 Haziran 2008 tarihinde Wayback Machine sitesinde arşivlendi.". Science @ guardian.co.uk.
+↑ Trudy E. Bell and Tony Phillips (March 12, 2002). " Once Upon a Water Planet 1 Haziran 2008 tarihinde Wayback Machine sitesinde arşivlendi. ".Science @ NASA. Retrieved on 2008-06-21.
+1 2 "Water ice in crater at Martian north pole". 2 Ekim 2012 tarihinde kaynağından arşivlendi. Erişim tarihi: 7 Şubat 2009.
+1 2 "Scientists Discover Concealed Glaciers on Mars at Mid-Latitudes". 25 Temmuz 2011 tarihinde kaynağından arşivlendi. Erişim tarihi: 7 Şubat 2009.
+↑ NASA (2008-07-31). "NASA Spacecraft Confirms Martian Water, Mission Extended 18 Nisan 2012 tarihinde Wayback Machine sitesinde arşivlendi.". Science @ NASA.
+↑ "NASA Images Suggest Water Still Flows in Brief Spurts on Mars 7 Ağustos 2011 tarihinde Wayback Machine sitesinde arşivlendi.". NASA/JPL. 2006-12-06.
+↑ Webster, G.; Beasley, D. (2005-09-20). "Orbiter's Long Life Helps Scientists Track Changes on Mars 30 Nisan 2007 tarihinde Wayback Machine sitesinde arşivlendi.". NASA.
+1 2 "Arşivlenmiş kopya". 30 Eylül 2015 tarihinde kaynağından arşivlendi. Erişim tarihi: 29 Eylül 2015.
+1 2 3 David R. Williams (September 1, 2004). "Mars Fact Sheet 12 Haziran 2010 tarihinde Wayback Machine sitesinde arşivlendi.". National Space Science Data Center. NASA.
+↑ "Mars". Oxford English Dictionary (3rd ed.). Oxford University Press. Eylül 2005.
+↑ "Planetary Names: Planet and Satellite Names and Discoverers". 21 Ağustos 2014 tarihinde kaynağından arşivlendi. Erişim tarihi: 6 Mayıs 2020.
+↑ Ἄρης]. Liddell, Henry George; Scott, Robert; A Greek–English Lexicon at the Perseus Project
+↑ "Merrîh". lugatinaci.com. 16 Ekim 2021 tarihinde kaynağından arşivlendi. Erişim tarihi: 4 Mart 2021.
+↑ "sakıt". Nişanyan Sözlük. 14 Aralık 2024 tarihinde kaynağından arşivlendi.
+↑ Peplow, Mark. "How Mars got its rust 4 Mayıs 2008 tarihinde Wayback Machine sitesinde arşivlendi.".
+↑ Karasal gezegen
+↑ Goddard Space Flight Center. "New Map Provides More Evidence Mars Once Like Earth 22 Ağustos 2021 tarihinde Wayback Machine sitesinde arşivlendi.".
+↑ Dave Jacqué (2003-09-26). "APS X-rays reveal secrets of Mars' core 9 Ocak 2006 tarihinde Wayback Machine sitesinde arşivlendi." (in English). Argonne National Laboratory.
+↑ McMahon, Peter (2008-03-04). "Mars avalanche caught on camera 2 Eylül 2021 tarihinde Wayback Machine sitesinde arşivlendi.". Discovery Channel. CTVglobemedia.
+↑ "Giant Asteroid Flattened Half of Mars, Studies Suggest 27 Temmuz 2023 tarihinde Wayback Machine sitesinde arşivlendi.". Scientific American.
+↑ "Huge Meteor Strike Explains Mars’s Shape, Reports Say 19 Mart 2015 tarihinde Wayback Machine sitesinde arşivlendi.". New York Times.
+↑ Le Maistre, Sébastien; Rivoldini, Attilio; Caldiero, Alfonso; Yseboodt, Marie; Baland, Rose-Marie; Beuthe, Mikael; Van Hoolst, Tim; Dehant, Véronique; Folkner, William M.; Buccino, Dustin; Kahan, Daniel; Marty, Jean-Charles; Antonangeli, Daniele; Badro, James; Drilleau, Mélanie (14 Haziran 2023). "Spin state and deep interior structure of Mars from InSight radio tracking". Nature (İngilizce). 619 (7971): 733-737. Bibcode:2023Natur.619..733L. doi:10.1038/s41586-023-06150-0. ISSN 1476-4687. PMID 37316663. 12 Ekim 2023 tarihinde kaynağından arşivlendi2 Kasım 2023.
+↑ Rayne, Elizabeth (2 Temmuz 2023). "Mars has liquid guts and strange insides, InSight suggests". Ars Technica (İngilizce). 3 Temmuz 2023 tarihinde kaynağından arşivlendi. Erişim tarihi: 3 Temmuz 2023.
+↑ Andrews, Robin George (25 Ekim 2023). "A Radioactive Sea of Magma Hides Under the Surface of Mars - The discovery helped to show why the red planet's core is not as large as earlier estimates had suggested it might be". The New York Times. 25 Ekim 2023 tarihinde kaynağından arşivlendi. Erişim tarihi: 26 Ekim 2023.
+↑ "Martian soil 'could support life' 13 Ağustos 2011 tarihinde Wayback Machine sitesinde arşivlendi.". BBC News. 2008-06-27.
+↑ Chang, Alicia. "Scientists: Salt in Mars soil not bad for life 16 Ağustos 2008 tarihinde Wayback Machine sitesinde arşivlendi.". AP.
+↑ "NASA Spacecraft Analyzing Martian Soil Data 22 Mayıs 2017 tarihinde Wayback Machine sitesinde arşivlendi.". JPL.
+1 2 Than, Ker (13 September 2005). "Scientists Reconsider Habitability of Saturn's Moon". Science.com.
+1 2 "NASA Images Suggest Water Still Flows in Brief Spurts on Mars". NASA. 2006.
+↑ Haberle, R. M.; et al. (2001). "On the possibility of liquid water on present-day Mars 5 Ocak 2009 tarihinde Wayback Machine sitesinde arşivlendi.". J. Geophys. Res. 106(E10), 23,317–23,326. (abstract 7 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi., full paper requires purchase or AGU subscription)
+↑ Heldmann, Jennifer L.; et al. (2005-05-07), "Formation of Martian gullies by the action of liquid water flowing under current Martian environmental conditions 1 Ekim 2008 tarihinde Wayback Machine sitesinde arşivlendi." (PDF), Journal of Geophysical Research 110: Eo5004, doi:10.1029/2004JE002261 7 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi., 'conditions such as now occur on Mars, outside of the temperature-pressure stability regime of liquid water' … 'Liquid water is typically stable at the lowest elevations and at low latitudes on the planet because the atmospheric pressure is greater than the vapor pressure of water and surface temperatures in equatorial regions can reach 273 K for parts of the day [Haberle et al., 2001]'
+1 2 Kostama, V.-P.; Kreslavsky, M. A.; Head, J. W. (2006-06-03), "Recent high-latitude icy mantle in the northern plains of Mars: Characteristics and ages of emplacement 18 Mart 2009 tarihinde Wayback Machine sitesinde arşivlendi.", Geophysical Research Letters 33: L11201, doi:10.1029/2006GL025946 7 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi., 'Martian high-latitude zones are covered with a smooth, layered ice-rich mantle'
+↑ "Mars' South Pole Ice Deep and Wide 16 Temmuz 2012 tarihinde Wayback Machine sitesinde arşivlendi.". NASA. March 15, 2007.
+↑ "NASA (July 31, 2008). "NASA Spacecraft Confirms Martian Water, Mission Extended". Science @ NASA". 18 Nisan 2012 tarihinde kaynağından arşivlendi. Erişim tarihi: 7 Şubat 2009.
+↑ Murray, John B.; et al. (2005-03-17), "Evidence from the Mars Express High Resolution Stereo Camera for a frozen sea close to Mars' equator", Nature 434: 352–356, doi:10.1038/nature03379 15 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi.
+↑ Kerr, Richard A. (March 4, 2005), "Ice or Lava Sea on Mars? A Transatlantic Debate Erupts", Science 307: 1390–1391, doi:10.1126/science.307.5714.1390a 26 Temmuz 2008 tarihinde Wayback Machine sitesinde arşivlendi., PMID 15746395 23 Kasım 2011 tarihinde Wayback Machine sitesinde arşivlendi.
+↑ "Arşivlenmiş kopya". 1 Ekim 2015 tarihinde kaynağından arşivlendi. Erişim tarihi: 29 Eylül 2015.
+↑ "NASA Images Suggest Water Still Flows in Brief Spurts on Mars 7 Ağustos 2011 tarihinde Wayback Machine sitesinde arşivlendi.". NASA. 2006-12-06.
+↑ "Water flowed recently on Mars 11 Ocak 2009 tarihinde Wayback Machine sitesinde arşivlendi.". BBC. 2006-12-06.
+↑ "Water May Still Flow on Mars, NASA Photo Suggests 2 Ocak 2009 tarihinde Wayback Machine sitesinde arşivlendi.". NASA. December 6, 2006.
+↑ NASA (March 3, 2004).Mineral in Mars 'Berries' Adds to Water Story 9 Kasım 2007 tarihinde Wayback Machine sitesinde arşivlendi.. Press release.
+↑ Sheehan, William. "Areographers 1 Temmuz 2017 tarihinde Wayback Machine sitesinde arşivlendi.". The Planet Mars: A History of Observation and Discovery.
+↑ "Topography 12 Ekim 2007 tarihinde Wayback Machine sitesinde arşivlendi.". Think Quest.
+↑ Ashley Yeager (19 Temmuz 2008). "Impact May Have Transformed Mars 17 Ekim 2012 tarihinde Wayback Machine sitesinde arşivlendi.". ScienceNews.org.
+↑ Ian Sample (26 Haziran 2008). "Cataclysmic impact created north-south divide on Mars 28 Haziran 2008 tarihinde Wayback Machine sitesinde arşivlendi.". Science @ guardian.co.uk.
+↑ Frommert, H.; Kronberg, C.. "Christiaan Huygens 25 Aralık 2005 tarihinde Wayback Machine sitesinde arşivlendi.".
+↑ Wright, Shawn (2003-03-04). "Infrared Analyses of Small Impact Craters on Earth and Mars 12 Haziran 2007 tarihinde Wayback Machine sitesinde arşivlendi.". University of Pittsburgh.
+↑ "Mars Global Geography 15 Haziran 2006 tarihinde Wayback Machine sitesinde arşivlendi.". Windows to the Universe.
+↑ Lucchitta, B. K.; Rosanova, C. E. (August 26, 2003). "Valles Marineris; The Grand Canyon of Mars 11 Haziran 2011 tarihinde Wayback Machine sitesinde arşivlendi.". USGS.
+↑ G. E. Cushing, T. N. Titus, J. J. Wynne, P. R. Christensen. (2007). "Themis Observes Possible Cave Skylights on Mars 15 Eylül 2011 tarihinde Wayback Machine sitesinde arşivlendi." (PDF). Lunar and Planetary Science XXXVIII.
+↑ "'Cave entrances' spotted on Mars 28 Ağustos 2007 tarihinde Wayback Machine sitesinde arşivlendi.". NAU.
+↑ Philips, Tony (2001). "The Solar Wind at Mars 23 Mart 2010 tarihinde Wayback Machine sitesinde arşivlendi.". Science@NASA.
+↑ R. Lundin, S. Barabash, H. Andersson, M. Holmström, A. Grigoriev, M. Yamauchi, J.-A. Sauvaud, A. Fedorov, E. Budnik, J.-J. Thocaven,2 D. Winningham, R. Frahm, J. Scherrer, J. Sharber, K. Asamura, H. Hayakawa, A. Coates, D. R. Linder, C. Curtis, K. C. Hsieh, B. R. Sandel, M. Grande, M. Carter, D. H. Reading, H. Koskinen, E. Kallio, P. Riihela, W. Schmidt, T. Säles, J. Kozyra, N. Krupp, J. Woch, J. Luhmann, S. McKenna-Lawler, R. Cerulli-Irelli, S. Orsini, M. Maggi, A. Mura, A. Milillo, E. Roelof, D. Williams, S. Livi, P. Brandt, P. Wurz, P. Bochsler (2004). "Solar Wind-Induced Atmospheric Erosion at Mars: First Results from ASPERA-3 on Mars Express". Science 305: 1933–1936. doi:10.1126/science.1101860 15 Mayıs 2008 tarihinde Wayback Machine sitesinde arşivlendi..PMID 15448263. 23 Kasım 2011 tarihinde Wayback Machine sitesinde arşivlendi.
+↑ David R. Williams (1 Eylül, 2004). "Mars Fact Sheet 12 Haziran 2010 tarihinde Wayback Machine sitesinde arşivlendi.". National Space Science Data Center. NASA.
+↑ Lemmon; et al. (2004). "Atmospheric Imaging Results from Mars Rovers". Science 306: 1753–1756. doi:10.1126/science.1104474 19 Haziran 2009 tarihinde Wayback Machine sitesinde arşivlendi.. PMID 15576613 23 Kasım 2011 tarihinde Wayback Machine sitesinde arşivlendi..
+↑ V. Formisano, S. Atreya, T. Encrenaz, N. Ignatiev, M. Giuranna (2004). "Detection of Methane in the Atmosphere of Mars". Science 306: 1758–1761. doi:10.1126/science.1101732 19 Haziran 2009 tarihinde Wayback Machine sitesinde arşivlendi.. PMID 15514118 21 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi..
+↑ "Mars Express confirms methane in the Martian atmosphere 30 Ocak 2012 tarihinde Wayback Machine sitesinde arşivlendi.". ESA. March 30, 2004.
+↑ Martin Baucom (2006). "Life on Mars? 23 Şubat 2006 tarihinde Wayback Machine sitesinde arşivlendi.". American Scientist 94 (2): 119–120.
+↑ C. Oze, M. Sharma (2005). "Have olivine, will gas: Serpentinization and the abiogenic production of methane on Mars". Geophys. Res. Lett. 32: L10203. doi:10.1029/2005GL022691. 17 Mayıs 2008 tarihinde Wayback Machine sitesinde arşivlendi.
+↑ J. T. Mellon, W. C. Feldman, T. H. Prettyman (2003). "The presence and stability of ground ice in the southern hemisphere of Mars 11 Mart 2008 tarihinde Wayback Machine sitesinde arşivlendi.". Icarus 169 (2): 324–340. doi:10.1016/j.icarus.2003.10.022.
+↑ "Mars Rovers Spot Water-Clue Mineral, Frost, Clouds 24 Şubat 2012 tarihinde Wayback Machine sitesinde arşivlendi.". NASA. December 13, 2004.
+↑ Haberle, R. M.; et al. (2001). "On the possibility of liquid water on present-day Mars 5 Ocak 2009 tarihinde Wayback Machine sitesinde arşivlendi.". J. Geophys. Res.. 106(E10), 23,317–23,326. (abstract 7 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi., full paper requires purchase or AGU subscription)
+↑ "Mars' desert surface... 7 Temmuz 2007 tarihinde Wayback Machine sitesinde arşivlendi.". MGCM Press release. NASA.
+↑ Goodman, Jason C (September 22, 1997). "The Past, Present, and Possible Future of Martian Climate 10 Kasım 2010 tarihinde Wayback Machine sitesinde arşivlendi.". MIT.
+↑ Philips, Tony (2001-07-16). "Planet Gobbling Dust Storms 13 Haziran 2006 tarihinde Wayback Machine sitesinde arşivlendi.". Science @ NASA.
+↑ Darling, David. "Mars, polar caps, ENCYCLOPEDIA OF ASTROBIOLOGY, ASTRONOMY, AND SPACEFLIGHT 13 Ağustos 2011 tarihinde Wayback Machine sitesinde arşivlendi.".
+↑ Phillips, Tony. "Mars is Melting, Science at NASA 24 Şubat 2007 tarihinde Wayback Machine sitesinde arşivlendi.".
+↑ J. J. Plaut, G. Picardi, A. Safaeinili, A. B. Ivanov, S. M. Milkovich, A. Cicchetti, W. Kofman, J. Mouginot, W. M. Farrell, R. J. Phillips, S. M. Clifford, A. Frigeri, R. Orosei, C. Federico, I. P. Williams, D. A. Gurnett, E. Nielsen, T. Hagfors, E. Heggy, E. R. Stofan, D. Plettemeier, T. R. Watters, C. J. Leuschen, P. Edenhofer (2007). "Subsurface Radar Sounding of the South Polar Layered Deposits of Mars". Science 315: 92. doi:10.1126/science.1139672 21 Ağustos 2008 tarihinde Wayback Machine sitesinde arşivlendi.. PMID 17363628 23 Kasım 2011 tarihinde Wayback Machine sitesinde arşivlendi..
+↑ Pelletier J. D. (2004). "How do spiral troughs form on Mars? 27 Kasım 2011 tarihinde Wayback Machine sitesinde arşivlendi.". Geology 32: 365–367. doi:10.1130/G20228.2.
+↑ "MarsToday.Com". Mars Polar Cap Mysery Solved.
+↑ "Mars' Orbital eccentricity over time 7 Mart 2008 tarihinde Wayback Machine sitesinde arşivlendi.". Solex. Universita' degli Studi di Napoli Federico II. 2003.
+↑ Jean Meeus (March 2003). "When Was Mars Last This Close? 16 Mayıs 2011 tarihinde Wayback Machine sitesinde arşivlendi.". International Planetarium Society.
+↑ Ron Baalke (2003-08-22). "Mars Makes Closest Approach In Nearly 60,000 Years 2 Temmuz 2015 tarihinde Wayback Machine sitesinde arşivlendi.". meteorite-list.
+↑ "Close Inspection for Phobos 14 Ocak 2012 tarihinde Wayback Machine sitesinde arşivlendi.". ESA website.
+↑ Ellis, Scott. "Geological History: Moons of Mars 17 Mayıs 2007 tarihinde Wayback Machine sitesinde arşivlendi.". CalSpace.
+1 2 Arnett, Bill (2004-11-20). "Phobos 14 Ağustos 2011 tarihinde Wayback Machine sitesinde arşivlendi.". nineplanets.
+↑ Helen Briggs (BBC science reporter, Boston) (2008-02-15). "Early Mars 'too salty' for life 17 Mayıs 2012 tarihinde Wayback Machine sitesinde arşivlendi.". BBC News.
+↑ The Carnegie Institution Geophysical Laboratory Seminar, "Analysis of evidence of Mars life" held 05/14/2007; Summary of the lecture given by Gilbert V. Levin, Ph.D. 30 Temmuz 2016 tarihinde Wayback Machine sitesinde arşivlendi., published by Electroneurobiología vol. 15 (2), pp. 39-47, 2007
+↑ Navarro-González, R; Navarro, K. F.; de la Rosa, J., Iñiguez, E.; Molina, P.; Miranda, L. D.; Morales, P; Cienfuegos, E.; Coll, P.; Raulin, F., Amils, R. and McKay, C. P. (2006), "The limitations on organic detection in Mars-like soils by thermal volatilization-gas chromato-graphy-MS and their implications for the Viking results", Proc. Natl. Academy of Sciences 103 (44), 16089-16094.
+↑ Chambers, Paul (1999), Life on Mars; The Complete Story, London: Blandford, ISBN 0-7137-2747-0
+↑ "Gillevinia-straata". 28 Temmuz 2011 tarihinde kaynağından arşivlendi. Erişim tarihi: 7 Şubat 2009.
+↑ "Phoenix Returns Treasure Trove for Science 13 Kasım 2011 tarihinde Wayback Machine sitesinde arşivlendi.". NASA/JPL. 2008-06-26.
+↑ Evidence for ancient Martian life. E. K. Gibson Jr., F. Westall, D. S. McKay, K. Thomas-Keprta, S. Wentworth, and C. S. Romanek, Mail Code SN2, NASA Johnson Space Center, Houston TX 77058, USA.
+↑ "Allan Hills 84001 12 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi.". The Meteorolitical Society. April 2008.
+↑ Crenson, Matt (2006-08-06). "After 10 years, few believe life on Mars 9 Ağustos 2006 tarihinde Wayback Machine sitesinde arşivlendi.". Associated Press (on space.com. 24 Şubat 2011 tarihinde Wayback Machine sitesinde arşivlendi.)
+↑ McKay, D.S., Gibson, E.K., ThomasKeprta, K.L., Vali, H., Romanek, C.S., Clemett, S.J., Chillier, X.D.F., Maechling, C.R., Zare, R.N. (1996). "Search for Past Life on Mars: Possible Relic Biogenic Activity in Martian Meteorite ALH84001". Science 273: 924–930. doi:10.1126/science.273.5277.924 1 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi..PMID 8688069 11 Aralık 2008 tarihinde Wayback Machine sitesinde arşivlendi..
+↑ Vladimir A. Krasnopolsky, Jean-Pierre Maillard, Tobias C. Owen (2004). "Detection of methane in the Martian atmosphere: evidence for life?". Icarus 172: 537–547. doi:10.1016/j.icarus.2004.07.004.
+↑ "Formaldehyde claim inflames Martian debate 27 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi.". Nature. February 25, 2005. doi:10.1038/news050221-15 26 Aralık 2008 tarihinde Wayback Machine sitesinde arşivlendi..
+↑ Gánti, Tibor; András Horváth, Szaniszló Bérczi, Albert Gesztesi and Eörs Szathmáry (2003-10-31). "Dark Dune Spots: Possible Biomarkers on Mars?". Origins of Life and Evolution of Biospheres Volume 33 (Numbers 4-5): 515-557. doi:10.1023/A:1025705828948. Retrieved on 18 November 2008.
+↑ Gánti, T. et al, "Evidence For Water by Mars Odyssey is Compatible with a Biogenic DDS-Formation Process 27 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi.". (PDF) Lunar and Planetary Science Conference XXXVI (2003)
+↑ Horváth, A., et al, Annual Change of Martian DDS-Seepages 27 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi.. (PDF) Lunar and Planetary Science Conference XXXVI (2005).
+↑ DasSarma,Shiladitya. "Extreme Halophiles Are Models for Astrobiology 2 Şubat 2007 tarihinde Wayback Machine sitesinde arşivlendi." (PDF).
+↑ Vasavada, A.; K. E. Herkenhoff (1999). "SURFACE PROPERTIES OF MARS’ POLAR LAYERED DEPOSITS AND POLAR LANDING SITES 27 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi.." (PDF). NASA.
+↑ " Martian spots warrant a close look 16 Haziran 2009 tarihinde Wayback Machine sitesinde arşivlendi.". European Space Agency. March 13, 2002.
+↑ "Life on Mars? Graphene could make it a reality". Hayley Cox. The University of Manchester. 1 Şubat 2018. 5 Temmuz 2020 tarihinde kaynağından arşivlendi. Erişim tarihi: 5 Temmuz 2020.
+↑ "Arşivlenmiş kopya". 2 Ekim 2015 tarihinde kaynağından arşivlendi. Erişim tarihi: 11 Ekim 2015.
+↑ "Other Mars Missions 20 Eylül 2006 tarihinde Wayback Machine sitesinde arşivlendi.". Journey through the galaxy.
+↑ "Mars Global Surveyor 15 Nisan 2006 tarihinde Wayback Machine sitesinde arşivlendi.". CNN- Destination Mars.
+↑ "Mars Pulls Phoenix In 27 Mayıs 2008 tarihinde Wayback Machine sitesinde arşivlendi.". University of Arizona Phoenix mission Website.
+↑ "Phoenix: The Search for Water 11 Ocak 2012 tarihinde Wayback Machine sitesinde arşivlendi.". NASA website.
+↑ "Water Confirmed on Mars". UANews.org.
+↑ "NASA's Mars Odyssey Shifting Orbit for Extended Mission 13 Mart 2012 tarihinde Wayback Machine sitesinde arşivlendi.". nasa.com. October 9, 2008.
+↑ Britt, Robert (March 14, 2003). "Odyssey Spacecraft Generates New Mars Mysteries 5 Aralık 2003 tarihinde Wayback Machine sitesinde arşivlendi.". Space.com.
+↑ "Arşivlenmiş kopya". 24 Ocak 2013 tarihinde kaynağından arşivlendi. Erişim tarihi: 5 Mart 2013.
+↑ Bertaux, Jean-Loup; et al. (June 9, 2005). "Discovery of an aurora on Mars 29 Eylül 2007 tarihinde Wayback Machine sitesinde arşivlendi.". Nature Magazine.
+↑ "Home". emiratesmarsmission.ae (İngilizce). 16 Temmuz 2020 tarihinde kaynağından arşivlendi. Erişim tarihi: 29 Mart 2021.
+↑ "Mars helikopteri NASA Mars". 16 Nisan 2020 tarihinde kaynağından arşivlendi. Erişim tarihi: 22 Nisan 2021.
+↑ "NASA Selects 'MAVEN' Mission to Study Mars Atmosphere". 19 Haziran 2009 tarihinde kaynağından arşivlendi. Erişim tarihi: 8 Şubat 2009.
+↑ "N° 11–2016: Second ExoMars mission moves to next launch opportunity in 2020". ESA. 2 Mayıs 2016. 9 Şubat 2019 tarihinde kaynağından arşivlendi. Erişim tarihi: 5 Temmuz 2020.
+↑ "Rusya-Avrupa Mars görevi ExoMars askıya alındı". T24. 17 Şubat 2023 tarihinde kaynağından arşivlendi. Erişim tarihi: 17 Şubat 2023.
+↑ Rincon, Paul (November 10, 2006). "European Mars launch pushed back 17 Mayıs 2012 tarihinde Wayback Machine sitesinde arşivlendi.".
+↑ "Introduction to the MetNet Mars Mission 22 Mart 2012 tarihinde Wayback Machine sitesinde arşivlendi.". Finnish Meteorological Institute.
+↑ " The MetNet Mars Precursor Mission 22 Mart 2012 tarihinde Wayback Machine sitesinde arşivlendi.". Finnish Meteorological Institute.
+↑ "NASA aims to put man on Mars by 2037".
+↑ "Arşivlenmiş kopya". 24 Şubat 2011 tarihinde kaynağından arşivlendi. Erişim tarihi: 10 Ekim 2015.
+↑ "Liftoff for Aurora: Europe’s first steps to Mars, the Moon and beyond 2 Ekim 2010 tarihinde Wayback Machine sitesinde arşivlendi.". October 11, 2002.
+↑ "About" (İngilizce). Mars One. 9 Kasım 2013 tarihinde kaynağından arşivlendi. Erişim tarihi: 6 Ağustos 2013.
+↑ "Deimos 7 Mayıs 2006 tarihinde Wayback Machine sitesinde arşivlendi.". Planetary Societies's Explore the Cosmos.
+↑ Bertaux, Jean-Loup; et al. (2005-06-09). "Discovery of an aurora on Mars 29 Eylül 2007 tarihinde Wayback Machine sitesinde arşivlendi.". Nature Magazine.
+↑ " Mars Observing FAQ 14 Mart 2012 tarihinde Wayback Machine sitesinde arşivlendi.". Shallow Sky.
+↑ "The cycle of close and far Martian oppositions 11 Mart 2020 tarihinde Wayback Machine sitesinde arşivlendi.". EarthSky. 30 Temmuz 2018.
+↑ Breyer, Stephen (March 1979). "Mutual Occultation of Planets". Sky and Telescope 57 #3: 220.
+↑ Snyder, Dave (May 2001). "An Observational History of Mars 6 Ocak 2009 tarihinde Wayback Machine sitesinde arşivlendi.".
+↑ Sagan, Carl (1980). Cosmos. New York, USA: Random House. p. 107. ISBN 0-394-50294-9.
+↑ Zahnle K. (2001). "Decline and fall of the Martian empire". Nature 412: 209–213. doi:10.1038/35084148 12 Eylül 2011 tarihinde Wayback Machine sitesinde arşivlendi..
+↑ Salisbury F. B. (1962). "Martian Biology". Science (journal) 136 (3510): 17–26.
+↑ "Britannica/Mars". 24 Haziran 2008 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ Sheehan, William (1997-02-02). "Motions of Mars 20 Haziran 2006 tarihinde Wayback Machine sitesinde arşivlendi.". The Planet Mars: A History of Observation and Discovery.
+↑ "The name Mars/Areos aster- Nergal". 6 Eylül 2009 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ "PYROEIS". 2 Aralık 2008 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ "Theosophical Glossary/Mangala". 16 Şubat 2009 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ "Hindu_calendar". 13 Kasım 2012 tarihinde kaynağından arşivlendi. Erişim tarihi: 22 Mart 2020.
+↑ "Planetary Gemologists Association". 23 Ocak 2009 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ "Theosophical Glossary/Angaraka". 16 Şubat 2009 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ "The Duat and Perihelion of the Dark Star". 1 Eylül 2019 tarihinde kaynağından arşivlendi. Erişim tarihi: 22 Mart 2020.
+↑ "ESA Science Ma'adim Vallis". 25 Kasım 2012 tarihinde kaynağından arşivlendi. Erişim tarihi: 25 Kasım 2012.
+↑ Encyclopedia/Bahram-Mars
+↑ Qi Zheng
+↑ "Alchemical Great Work". 1 Aralık 2012 tarihinde kaynağından arşivlendi. Erişim tarihi: 1 Aralık 2012.
+↑ "Planet Symbols 16 Aralık 2003 tarihinde Wayback Machine sitesinde arşivlendi.". NASA solar system exploration.
+↑ "Percivel Lowell's Canals 19 Şubat 2007 tarihinde Wayback Machine sitesinde arşivlendi.".
+↑ Tesla, Nikola (February 19, 1901). "Talking with the Planets 1 Eylül 2011 tarihinde Wayback Machine sitesinde arşivlendi.". Collier's Weekly.
+↑ Cheney, Margaret (1981). Tesla, man out of time. Englewood Cliffs, New Jersey: Prentice-Hall. p. 162. ISBN 978-0-13-906859-1. OCLC 7672251 5 Ocak 2009 tarihinde Wayback Machine sitesinde arşivlendi..
+↑ "Departure of Lord Kelvin", The New York Times, May 11, 1902, p.29.
+↑ Professor Pickering (January 16, 1901). "The Light Flash From Mars 24 Şubat 2009 tarihinde Wayback Machine sitesinde arşivlendi." (PDF). The New York Times. Archived from the original on 2007-05-20.
+↑ "Martian pyramids". 26 Ocak 2009 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ "Face on Mars". 20 Şubat 2009 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ "Articlecs and photos about Martian mysteries". 26 Ocak 2009 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ "MARS - CYDONIA INFORMATION INCLUDES VIKING AND SURVEYOR PHOTOS AND OPINIONS". 30 Ocak 2009 tarihinde kaynağından arşivlendi. Erişim tarihi: 14 Şubat 2009.
+↑ "Radio's War of the Worlds Broadcast (1938) 22 Şubat 1999 tarihinde Wayback Machine sitesinde arşivlendi. ".
+Dış bağlantılar
+
+
