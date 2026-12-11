@@ -62,6 +62,13 @@ def count_words(chunks):
 
     return df
 
+def avg_len(chunks):
+    return sum(len(t) for t in all_tokens(chunks)) / len(chunks)
+
+
+def all_tokens(chunks):
+    return [tokenize((chunk['heading'] or "") + " " + chunk['text']) for chunk in chunks]
+
 
 def idf(word, df,n):
     return math.log((n-df[word] + 0.5) / (df[word] + 0.5) + 1)
@@ -80,8 +87,8 @@ if __name__ == "__main__":
     # Counter({'mars': 2, 'is': 2, 'red': 1, 'big': 1})
     chunks = chunk_documents(read_documents("Documents"), SIZE)
     df = count_words(chunks)
-    all_tokens = [tokenize((c["heading"] or "") + " " + c["text"]) for c in chunks]
-    avg_len = sum(len(t) for t in all_tokens) / len(chunks)
+    #all_tokens = [tokenize((c["heading"] or "") + " " + c["text"]) for c in chunks]
+    #avg_len = sum(len(t) for t in all_tokens) / len(chunks)
     print(round(avg_len, 1))
 
     for question in ["Olympus Mons volcano", "length of day on Earth", "Mars'ın uyduları nelerdir?"]:
@@ -91,7 +98,7 @@ if __name__ == "__main__":
         for chunk, points in search(question, chunks):
             print(points, chunk["resource"], "›", chunk["heading"], "|", chunk["text"][:50])
         print("--- bm25")
-        for chunk, points in bm25_search(question, chunks, all_tokens, df, avg_len):
+        for chunk, points in bm25_search(question, chunks, all_tokens(chunks), df, avg_len):
             print(round(points, 2), chunk["resource"], "›", chunk["heading"], "|", chunk["text"][:50])
     # query_tokens = tokenize("length of day on Earth")
     # for i, c in enumerate(chunks):
