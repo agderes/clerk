@@ -10,14 +10,12 @@ def hybrid_search(query, chunks, embeddings, model, top_k=3):
     result= {}
     keyword_search_result = ks.bm25_search(query, chunks, ks.all_tokens(chunks), ks.count_words(chunks), ks.avg_len(chunks), topk_k=50)
     semantic_search_result = semantic_search(semantic_query(query), chunks, embeddings, model, top_k=50)
-    for rank, (chunk, point) in enumerate(keyword_search_result[:50], start=1):
-        chunk_index = chunks.index(chunk)
-        result[chunk_index] = result.get(chunk_index, 0) + 1 / (60 + rank)
-        
-    for rank, (chunk, point) in enumerate(semantic_search_result[:50], start=1):
-        chunk_index = chunks.index(chunk)
-        result[chunk_index] = result.get(chunk_index, 0) + 1 / (60 + rank)
-        
+
+    for search_result in [keyword_search_result, semantic_search_result]:
+        for rank, (chunk, point) in enumerate(search_result, start=1):
+            chunk_index = chunks.index(chunk)
+            result[chunk_index] = result.get(chunk_index, 0) + 1 / (60+ rank)
+            
     best = sorted(result.items(), key=lambda pair: pair[1], reverse=True)[:top_k]
     data = []
     for chunk_index, point in best:
