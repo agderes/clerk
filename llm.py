@@ -3,6 +3,7 @@ import truststore
 from dotenv import load_dotenv
 import os
 import re
+import json
 from sentence_transformers import SentenceTransformer
 import numpy as np
 from read_resources import read_documents
@@ -28,38 +29,52 @@ GROQ_URL="https://api.groq.com/openai/v1/chat/completions"
 
 
 
-def ask_ollama(prompt, llm_model):
-    data = {
+def stream_ollama(prompt, llm_model):
+    data= {
         "model": llm_model,
         "messages": [{"role": "user", "content": prompt}],
-        "stream": False,
+        "stream": True
     }
-    response = requests.post(OLLAMA_URL, json=data)
-    
+    response = requests.post(OLLAMA_URL, json=data, stream=True)
     response.raise_for_status()
-    r = response.json()
-    return r['message']['content']
+    r = response.iter_lines()
+    for i in r:
+        if i == b"":
+            continue
+        res = json.loads(i)
+        yield res['message']['content']
 
-
-def ask_groq(prompt, llm_model):
+def stream_groq(prompt, llm_model):
     api_key = os.getenv(PROVIDERS["groq"]["key_env"])
     data={
         "model": llm_model,
         "messages": [{"role": "user", "content": prompt}],
-        "stream": False
+        "stream": True
         
     }
-    response = requests.post(GROQ_URL, json=data, headers={"Authorization": f"Bearer {api_key}"}, timeout=60)
+    response = requests.post(GROQ_URL, json=data, headers={"Authorization": f"Bearer {api_key}"}, timeout=60, stream=True)
     if not response.ok:
         print(response.text)
     response.raise_for_status()
-    r = response.json()
-    return r['choices'][0]['message']['content']
+    chunks = response.iter_lines()
+    for line in chunks:
+        line = line.decode("utf-8")
+        if not line:
+            continue
+        line = line.removeprefix("data: ")
+
+        if line == "[DONE]":
+            break
+        r = json.loads(line)
+        t= r['choices'][0]['delta']
+        text = t.get('content')
+        if text:
+            yield text
 
 
 PROVIDERS = {
-    "ollama": {"model_env": "OLLAMA_MODEL", "default": "gemma3:4b", "key_env": None, "ask": ask_ollama},
-    "groq": {"model_env": "GROQ_MODEL", "default": "openai/gpt-oss-20b", "key_env": "GROQ_API_KEY", "ask": ask_groq}
+    "ollama": {"model_env": "OLLAMA_MODEL", "default": "gemma3:4b", "key_env": None, "ask": stream_ollama},
+    "groq": {"model_env": "GROQ_MODEL", "default": "openai/gpt-oss-20b", "key_env": "GROQ_API_KEY", "ask": stream_groq}
 }
 
 
@@ -70,11 +85,15 @@ def ask_llm(prompt, provider, llm_model):
     return ask(prompt, llm_model)
 
 
+def remove_footnotes(text):
+    return re.sub(r"\[\w{1,3}\]", "", text)
+
+
 def build_prompt(question, results):
     
     context = []
     for no, (chunk, _) in enumerate(results, start=1):
-        context.append(f"[{no}] {chunk['resource']} > {chunk['heading'] or ''} \n {chunk['text']}")
+        context.append(f"[{no}] {chunk['resource']} > {remove_footnotes(chunk['heading'] or '')} \n {remove_footnotes(chunk['text'])}")
 
     context = "\n\n".join(context)
     prompt = f"{INSTRUCTIONS} \n Sources: {context} \n Question:{question}"
@@ -86,7 +105,7 @@ def is_refusal(answer):
 
 
 def clean_answer(answer):
-    return answer.replace(NO_ANSWER, "").strip()
+    return answer.replace(NO_ANSWER, "")
 
 
 def find_citations(answer, source_count):
@@ -147,12 +166,22 @@ if __name__ == "__main__":
         prompt = build_prompt(question, results)
         
         print("=" * 100)
-        answer = ask_llm(prompt, llm_provider, llm_model)
-        print(f"Answer: {clean_answer(answer)}")
+        answer = ""
+        wait = ""
+        hold = len(NO_ANSWER) - 1
+        for piece in ask_llm(prompt, llm_provider, llm_model):
+            answer += piece
+            wait = clean_answer(wait + piece)
+            print(wait[:-hold], end="", flush=True)
+            wait = wait[-hold:]
+
+        print(wait, end="", flush=True)
+        print()
+
         cited = find_citations(answer, len(results))
         if cited:
             print("Sources:")
             for no, (chunk, _) in enumerate(results, start=1):
                 if no in cited:
-                    print(f"[{no}] {chunk['resource']} > {chunk['heading'] or ''}")
+                    print(f"[{no}] {chunk['resource']} > {remove_footnotes(chunk['heading'] or '')}")
         
